@@ -1,20 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
-
-const DRUG_EXAMPLES = [
-  { label: 'Sildenafil', query: 'Sildenafil' },
-  { label: 'Aspirin', query: 'Aspirin' },
-  { label: 'Metformin', query: 'Metformin' },
-  { label: 'Minoxidil', query: 'Minoxidil' },
-  { label: 'Thalidomide', query: 'Thalidomide' },
-  { label: 'Duloxetine', query: 'Duloxetine' },
-];
-
-const TARGET_EXAMPLES = [
-  { label: 'P35354 (PTGS2 / COX-2)', query: 'P35354' },
-  { label: 'P28482 (MAPK1 / ERK2)', query: 'P28482' },
-  { label: 'P00533 (EGFR)', query: 'P00533' },
-  { label: 'P10636 (MAPT / Tau)', query: 'P10636' },
-];
+import examplesData from '../data/examples.json';
 
 export function SearchBar({
   mode,
@@ -23,6 +8,9 @@ export function SearchBar({
   recentSearches = [],
   onClearRecent,
   loading = false,
+  onOpenExamples,
+  examplesOpen = false,
+  examplesTriggerRef,
 }) {
   const [inputValue, setInputValue] = useState(query || '');
   const [prevQuery, setPrevQuery] = useState(query);
@@ -81,7 +69,7 @@ export function SearchBar({
     }
   };
 
-  const examples = mode === 'drug' ? DRUG_EXAMPLES : TARGET_EXAMPLES;
+  const examples = mode === 'drug' ? examplesData.drug.quick : examplesData.target.quick;
 
   return (
     <div className="search-section" ref={containerRef}>
@@ -191,6 +179,18 @@ export function SearchBar({
             {ex.label}
           </button>
         ))}
+        {onOpenExamples && (
+          <button
+            ref={examplesTriggerRef}
+            type="button"
+            className="chip-btn chip-more-btn"
+            onClick={onOpenExamples}
+            aria-haspopup="dialog"
+            aria-expanded={examplesOpen}
+          >
+            More examples
+          </button>
+        )}
       </div>
     </div>
   );

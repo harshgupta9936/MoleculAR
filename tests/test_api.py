@@ -238,3 +238,74 @@ def test_health_mismatch_returns_503(monkeypatch):
     assert resp.json() == patched_payload
 
 
+def test_examples_json_drugs_return_valid_results():
+    """Every drug in frontend/src/data/examples.json (quick + categories) passes pool, coverage, >=50 candidates, and non-zero top score."""
+    import json
+
+    examples_path = REPO_ROOT / "frontend" / "src" / "data" / "examples.json"
+    assert examples_path.exists(), "examples.json must exist"
+    with open(examples_path, "r", encoding="utf-8") as f:
+        examples_data = json.load(f)
+
+    quick_entries = examples_data["drug"]["quick"]
+    assert len(quick_entries) >= 4
+
+    drug_entries = [
+        item
+        for cat in examples_data["drug"]["categories"]
+        for item in cat["items"]
+    ]
+    assert len(drug_entries) >= 40
+
+    seen = set()
+    for entry in quick_entries + drug_entries:
+        q = entry["query"]
+        if q in seen:
+            continue
+        seen.add(q)
+        resp = client.post("/api/rank", json={"drug_name": q, "top_n": 50})
+        assert resp.status_code == 200, f"Failed /api/rank for {q}: {resp.text}"
+        data = resp.json()
+        assert data["query_has_targets"] is True, f"{q} missing targets"
+        assert data["query_has_side_effects"] is True, f"{q} missing side effects"
+        assert len(data["results"]) >= 50, f"{q} returned {len(data['results'])} candidates (<50)"
+        assert data["results"][0]["score"] > 0, f"{q} has zero top score"
+
+
+def test_examples_json_targets_return_valid_results():
+    """Every target in frontend/src/data/examples.json (quick + categories) returns >=20 candidates and unique labels."""
+    import json
+
+    examples_path = REPO_ROOT / "frontend" / "src" / "data" / "examples.json"
+    assert examples_path.exists(), "examples.json must exist"
+    with open(examples_path, "r", encoding="utf-8") as f:
+        examples_data = json.load(f)
+
+    quick_entries = examples_data["target"]["quick"]
+    assert len(quick_entries) >= 4
+
+    target_entries = [
+        item
+        for cat in examples_data["target"]["categories"]
+        for item in cat["items"]
+    ]
+    assert len(target_entries) >= 40
+
+    labels = [item["label"] for item in target_entries]
+    assert len(labels) == len(set(labels)), "Duplicate target display labels found in examples.json"
+
+    seen = set()
+    for entry in quick_entries + target_entries:
+        q = entry["query"]
+        if q in seen:
+            continue
+        seen.add(q)
+        resp = client.post("/api/target-search", json={"target_id": q, "top_n": 50})
+        assert resp.status_code == 200, f"Failed /api/target-search for {q}: {resp.text}"
+        data = resp.json()
+        assert data["query_has_targets"] is True, f"{q} query_has_targets is False"
+        assert len(data["results"]) >= 20, f"{q} returned {len(data['results'])} candidates (<20)"
+        assert data["results"][0]["score"] > 0, f"{q} has zero top score"
+
+
+

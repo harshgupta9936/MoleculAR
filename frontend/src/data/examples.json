@@ -1,0 +1,4483 @@
+{
+  "metadata": {
+    "target_names_source": "UniProt (CC BY 4.0)",
+    "target_names_retrieved_at": "2026-11-29",
+    "drug_grouping_source": "drugrepo.db atc_category",
+    "fallback_target_ids": []
+  },
+  "drug": {
+    "quick": [
+      {
+        "label": "Sildenafil",
+        "name": "Sildenafil",
+        "chembl_id": "CHEMBL1737",
+        "query": "Sildenafil"
+      },
+      {
+        "label": "Aspirin",
+        "name": "Aspirin",
+        "chembl_id": "CHEMBL25",
+        "query": "Aspirin"
+      },
+      {
+        "label": "Minoxidil",
+        "name": "Minoxidil",
+        "chembl_id": "CHEMBL802",
+        "query": "Minoxidil"
+      },
+      {
+        "label": "Thalidomide",
+        "name": "Thalidomide",
+        "chembl_id": "CHEMBL468",
+        "query": "Thalidomide"
+      },
+      {
+        "label": "Simvastatin",
+        "name": "Simvastatin",
+        "chembl_id": "CHEMBL1064",
+        "query": "Simvastatin"
+      },
+      {
+        "label": "Carbamazepine",
+        "name": "Carbamazepine",
+        "chembl_id": "CHEMBL108",
+        "query": "Carbamazepine"
+      }
+    ],
+    "categories": [
+      {
+        "name": "Cardiovascular",
+        "items": [
+          {
+            "name": "Captopril",
+            "chembl_id": "CHEMBL1560",
+            "query": "Captopril"
+          },
+          {
+            "name": "Cilazapril",
+            "chembl_id": "CHEMBL515606",
+            "query": "Cilazapril"
+          },
+          {
+            "name": "Ezetimibe",
+            "chembl_id": "CHEMBL1138",
+            "query": "Ezetimibe"
+          },
+          {
+            "name": "Fenofibrate",
+            "chembl_id": "CHEMBL672",
+            "query": "Fenofibrate"
+          },
+          {
+            "name": "Gemfibrozil",
+            "chembl_id": "CHEMBL457",
+            "query": "Gemfibrozil"
+          },
+          {
+            "name": "Irbesartan",
+            "chembl_id": "CHEMBL1513",
+            "query": "Irbesartan"
+          },
+          {
+            "name": "Lovastatin",
+            "chembl_id": "CHEMBL503",
+            "query": "Lovastatin"
+          },
+          {
+            "name": "Ramipril",
+            "chembl_id": "CHEMBL1168",
+            "query": "Ramipril"
+          },
+          {
+            "name": "Simvastatin",
+            "chembl_id": "CHEMBL1064",
+            "query": "Simvastatin"
+          },
+          {
+            "name": "Telmisartan",
+            "chembl_id": "CHEMBL1017",
+            "query": "Telmisartan"
+          },
+          {
+            "name": "Trandolapril",
+            "chembl_id": "CHEMBL1519",
+            "query": "Trandolapril"
+          },
+          {
+            "name": "Valsartan",
+            "chembl_id": "CHEMBL1069",
+            "query": "Valsartan"
+          }
+        ]
+      },
+      {
+        "name": "CNS",
+        "items": [
+          {
+            "name": "Agomelatine",
+            "chembl_id": "CHEMBL10878",
+            "query": "Agomelatine"
+          },
+          {
+            "name": "Amisulpride",
+            "chembl_id": "CHEMBL243712",
+            "query": "Amisulpride"
+          },
+          {
+            "name": "Amoxapine",
+            "chembl_id": "CHEMBL1113",
+            "query": "Amoxapine"
+          },
+          {
+            "name": "Aripiprazole",
+            "chembl_id": "CHEMBL1112",
+            "query": "Aripiprazole"
+          },
+          {
+            "name": "Carbamazepine",
+            "chembl_id": "CHEMBL108",
+            "query": "Carbamazepine"
+          },
+          {
+            "name": "Clonazepam",
+            "chembl_id": "CHEMBL452",
+            "query": "Clonazepam"
+          },
+          {
+            "name": "Clozapine",
+            "chembl_id": "CHEMBL42",
+            "query": "Clozapine"
+          },
+          {
+            "name": "Desvenlafaxine",
+            "chembl_id": "CHEMBL1118",
+            "query": "Desvenlafaxine"
+          },
+          {
+            "name": "Dothiepin",
+            "chembl_id": "CHEMBL1492500",
+            "query": "Dothiepin"
+          },
+          {
+            "name": "Doxepin",
+            "chembl_id": "CHEMBL1628227",
+            "query": "Doxepin"
+          },
+          {
+            "name": "Droperidol",
+            "chembl_id": "CHEMBL1108",
+            "query": "Droperidol"
+          },
+          {
+            "name": "Ethosuximide",
+            "chembl_id": "CHEMBL696",
+            "query": "Ethosuximide"
+          },
+          {
+            "name": "Ethotoin",
+            "chembl_id": "CHEMBL1095",
+            "query": "Ethotoin"
+          },
+          {
+            "name": "Felbamate",
+            "chembl_id": "CHEMBL1094",
+            "query": "Felbamate"
+          },
+          {
+            "name": "Iloperidone",
+            "chembl_id": "CHEMBL14376",
+            "query": "Iloperidone"
+          },
+          {
+            "name": "Isocarboxazid",
+            "chembl_id": "CHEMBL1201168",
+            "query": "Isocarboxazid"
+          },
+          {
+            "name": "Lacosamide",
+            "chembl_id": "CHEMBL58323",
+            "query": "Lacosamide"
+          },
+          {
+            "name": "Lamotrigine",
+            "chembl_id": "CHEMBL741",
+            "query": "Lamotrigine"
+          },
+          {
+            "name": "Levetiracetam",
+            "chembl_id": "CHEMBL1286",
+            "query": "Levetiracetam"
+          },
+          {
+            "name": "Levomepromazine",
+            "chembl_id": "CHEMBL1764",
+            "query": "Levomepromazine"
+          },
+          {
+            "name": "Mephenytoin",
+            "chembl_id": "CHEMBL861",
+            "query": "Mephenytoin"
+          },
+          {
+            "name": "Methsuximide",
+            "chembl_id": "CHEMBL697",
+            "query": "Methsuximide"
+          },
+          {
+            "name": "Mirtazapine",
+            "chembl_id": "CHEMBL654",
+            "query": "Mirtazapine"
+          },
+          {
+            "name": "Moclobemide",
+            "chembl_id": "CHEMBL86304",
+            "query": "Moclobemide"
+          },
+          {
+            "name": "Olanzapine",
+            "chembl_id": "CHEMBL715",
+            "query": "Olanzapine"
+          },
+          {
+            "name": "Oxcarbazepine",
+            "chembl_id": "CHEMBL1068",
+            "query": "Oxcarbazepine"
+          },
+          {
+            "name": "Perampanel",
+            "chembl_id": "CHEMBL1214124",
+            "query": "Perampanel"
+          },
+          {
+            "name": "Perphenazine",
+            "chembl_id": "CHEMBL567",
+            "query": "Perphenazine"
+          },
+          {
+            "name": "Phenytoin",
+            "chembl_id": "CHEMBL16",
+            "query": "Phenytoin"
+          },
+          {
+            "name": "Pimozide",
+            "chembl_id": "CHEMBL1423",
+            "query": "Pimozide"
+          },
+          {
+            "name": "Primidone",
+            "chembl_id": "CHEMBL856",
+            "query": "Primidone"
+          },
+          {
+            "name": "Reboxetine",
+            "chembl_id": "CHEMBL14370",
+            "query": "Reboxetine"
+          },
+          {
+            "name": "Risperidone",
+            "chembl_id": "CHEMBL85",
+            "query": "Risperidone"
+          },
+          {
+            "name": "Rufinamide",
+            "chembl_id": "CHEMBL1201754",
+            "query": "Rufinamide"
+          },
+          {
+            "name": "Thiothixene",
+            "chembl_id": "CHEMBL1201",
+            "query": "Thiothixene"
+          },
+          {
+            "name": "Topiramate",
+            "chembl_id": "CHEMBL220492",
+            "query": "Topiramate"
+          },
+          {
+            "name": "Trimethadione",
+            "chembl_id": "CHEMBL695",
+            "query": "Trimethadione"
+          },
+          {
+            "name": "Vigabatrin",
+            "chembl_id": "CHEMBL89598",
+            "query": "Vigabatrin"
+          },
+          {
+            "name": "Zonisamide",
+            "chembl_id": "CHEMBL750",
+            "query": "Zonisamide"
+          }
+        ]
+      },
+      {
+        "name": "Pain and inflammation",
+        "items": [
+          {
+            "name": "Benzydamine",
+            "chembl_id": "CHEMBL12610",
+            "query": "Benzydamine"
+          },
+          {
+            "name": "Celecoxib",
+            "chembl_id": "CHEMBL118",
+            "query": "Celecoxib"
+          },
+          {
+            "name": "Etodolac",
+            "chembl_id": "CHEMBL622",
+            "query": "Etodolac"
+          },
+          {
+            "name": "Etoricoxib",
+            "chembl_id": "CHEMBL416146",
+            "query": "Etoricoxib"
+          },
+          {
+            "name": "Ketoprofen",
+            "chembl_id": "CHEMBL571",
+            "query": "Ketoprofen"
+          },
+          {
+            "name": "Meloxicam",
+            "chembl_id": "CHEMBL599",
+            "query": "Meloxicam"
+          },
+          {
+            "name": "Nabumetone",
+            "chembl_id": "CHEMBL1070",
+            "query": "Nabumetone"
+          },
+          {
+            "name": "Oxaprozin",
+            "chembl_id": "CHEMBL1071",
+            "query": "Oxaprozin"
+          },
+          {
+            "name": "Parecoxib",
+            "chembl_id": "CHEMBL1206690",
+            "query": "Parecoxib"
+          },
+          {
+            "name": "Piroxicam",
+            "chembl_id": "CHEMBL527",
+            "query": "Piroxicam"
+          },
+          {
+            "name": "Rofecoxib",
+            "chembl_id": "CHEMBL122",
+            "query": "Rofecoxib"
+          },
+          {
+            "name": "Sulindac",
+            "chembl_id": "CHEMBL15770",
+            "query": "Sulindac"
+          },
+          {
+            "name": "Suprofen",
+            "chembl_id": "CHEMBL956",
+            "query": "Suprofen"
+          },
+          {
+            "name": "Valdecoxib",
+            "chembl_id": "CHEMBL865",
+            "query": "Valdecoxib"
+          }
+        ]
+      },
+      {
+        "name": "Diabetes and metabolism",
+        "items": [
+          {
+            "name": "Acarbose",
+            "chembl_id": "CHEMBL404271",
+            "query": "Acarbose"
+          },
+          {
+            "name": "Chlorpropamide",
+            "chembl_id": "CHEMBL498",
+            "query": "Chlorpropamide"
+          },
+          {
+            "name": "Empagliflozin",
+            "chembl_id": "CHEMBL2107830",
+            "query": "Empagliflozin"
+          },
+          {
+            "name": "Exenatide",
+            "chembl_id": "CHEMBL414357",
+            "query": "Exenatide"
+          },
+          {
+            "name": "Gliclazide",
+            "chembl_id": "CHEMBL427216",
+            "query": "Gliclazide"
+          },
+          {
+            "name": "Glimepiride",
+            "chembl_id": "CHEMBL1481",
+            "query": "Glimepiride"
+          },
+          {
+            "name": "Glipizide",
+            "chembl_id": "CHEMBL1073",
+            "query": "Glipizide"
+          },
+          {
+            "name": "Linagliptin",
+            "chembl_id": "CHEMBL237500",
+            "query": "Linagliptin"
+          },
+          {
+            "name": "Liraglutide",
+            "chembl_id": "CHEMBL4084119",
+            "query": "Liraglutide"
+          },
+          {
+            "name": "Miglitol",
+            "chembl_id": "CHEMBL1561",
+            "query": "Miglitol"
+          },
+          {
+            "name": "Nateglinide",
+            "chembl_id": "CHEMBL783",
+            "query": "Nateglinide"
+          },
+          {
+            "name": "Repaglinide",
+            "chembl_id": "CHEMBL1272",
+            "query": "Repaglinide"
+          },
+          {
+            "name": "Rosiglitazone",
+            "chembl_id": "CHEMBL121",
+            "query": "Rosiglitazone"
+          },
+          {
+            "name": "Tolazamide",
+            "chembl_id": "CHEMBL817",
+            "query": "Tolazamide"
+          },
+          {
+            "name": "Troglitazone",
+            "chembl_id": "CHEMBL408",
+            "query": "Troglitazone"
+          },
+          {
+            "name": "Vildagliptin",
+            "chembl_id": "CHEMBL142703",
+            "query": "Vildagliptin"
+          }
+        ]
+      },
+      {
+        "name": "Other",
+        "items": [
+          {
+            "name": "Abarelix",
+            "chembl_id": "CHEMBL1252",
+            "query": "Abarelix"
+          },
+          {
+            "name": "Abiraterone",
+            "chembl_id": "CHEMBL271227",
+            "query": "Abiraterone"
+          },
+          {
+            "name": "Acebutolol",
+            "chembl_id": "CHEMBL1200813",
+            "query": "Acebutolol"
+          },
+          {
+            "name": "Acenocoumarol",
+            "chembl_id": "CHEMBL397420",
+            "query": "Acenocoumarol"
+          },
+          {
+            "name": "Acetaminophen",
+            "chembl_id": "CHEMBL112",
+            "query": "Acetaminophen"
+          },
+          {
+            "name": "Acetazolamide",
+            "chembl_id": "CHEMBL1200814",
+            "query": "Acetazolamide"
+          },
+          {
+            "name": "Acetylcholine",
+            "chembl_id": "CHEMBL1184",
+            "query": "Acetylcholine"
+          },
+          {
+            "name": "Acitretin",
+            "chembl_id": "CHEMBL1131",
+            "query": "Acitretin"
+          },
+          {
+            "name": "Acyclovir",
+            "chembl_id": "CHEMBL1200380",
+            "query": "Acyclovir"
+          },
+          {
+            "name": "Adapalene",
+            "chembl_id": "CHEMBL1265",
+            "query": "Adapalene"
+          },
+          {
+            "name": "Albendazole",
+            "chembl_id": "CHEMBL1483",
+            "query": "Albendazole"
+          },
+          {
+            "name": "Alcaftadine",
+            "chembl_id": "CHEMBL1201747",
+            "query": "Alcaftadine"
+          },
+          {
+            "name": "Alendronate",
+            "chembl_id": "CHEMBL675",
+            "query": "Alendronate"
+          },
+          {
+            "name": "Alfentanil",
+            "chembl_id": "CHEMBL1200531",
+            "query": "Alfentanil"
+          },
+          {
+            "name": "Alfuzosin",
+            "chembl_id": "CHEMBL1723",
+            "query": "Alfuzosin"
+          },
+          {
+            "name": "Allopurinol",
+            "chembl_id": "CHEMBL1200477",
+            "query": "Allopurinol"
+          },
+          {
+            "name": "Alogliptin",
+            "chembl_id": "CHEMBL227529",
+            "query": "Alogliptin"
+          },
+          {
+            "name": "Alprazolam",
+            "chembl_id": "CHEMBL661",
+            "query": "Alprazolam"
+          },
+          {
+            "name": "Alvimopan",
+            "chembl_id": "CHEMBL270190",
+            "query": "Alvimopan"
+          },
+          {
+            "name": "Amantadine",
+            "chembl_id": "CHEMBL1569",
+            "query": "Amantadine"
+          },
+          {
+            "name": "Ambrisentan",
+            "chembl_id": "CHEMBL1111",
+            "query": "Ambrisentan"
+          },
+          {
+            "name": "Amcinonide",
+            "chembl_id": "CHEMBL1200732",
+            "query": "Amcinonide"
+          },
+          {
+            "name": "Amiloride",
+            "chembl_id": "CHEMBL1398126",
+            "query": "Amiloride"
+          },
+          {
+            "name": "Aminoglutethimide",
+            "chembl_id": "CHEMBL488",
+            "query": "Aminoglutethimide"
+          },
+          {
+            "name": "Amiodarone",
+            "chembl_id": "CHEMBL1083993",
+            "query": "Amiodarone"
+          },
+          {
+            "name": "Amitriptyline",
+            "chembl_id": "CHEMBL1200964",
+            "query": "Amitriptyline"
+          },
+          {
+            "name": "Amlexanox",
+            "chembl_id": "CHEMBL1096",
+            "query": "Amlexanox"
+          },
+          {
+            "name": "Amlodipine",
+            "chembl_id": "CHEMBL1200402",
+            "query": "Amlodipine"
+          },
+          {
+            "name": "Amoxicillin",
+            "chembl_id": "CHEMBL1082",
+            "query": "Amoxicillin"
+          },
+          {
+            "name": "Ampicillin",
+            "chembl_id": "CHEMBL1200758",
+            "query": "Ampicillin"
+          },
+          {
+            "name": "Amprenavir",
+            "chembl_id": "CHEMBL116",
+            "query": "Amprenavir"
+          },
+          {
+            "name": "Amsacrine",
+            "chembl_id": "CHEMBL43",
+            "query": "Amsacrine"
+          },
+          {
+            "name": "Anagrelide",
+            "chembl_id": "CHEMBL1200759",
+            "query": "Anagrelide"
+          },
+          {
+            "name": "Anastrozole",
+            "chembl_id": "CHEMBL1399",
+            "query": "Anastrozole"
+          },
+          {
+            "name": "Anidulafungin",
+            "chembl_id": "CHEMBL264241",
+            "query": "Anidulafungin"
+          },
+          {
+            "name": "Apixaban",
+            "chembl_id": "CHEMBL231779",
+            "query": "Apixaban"
+          },
+          {
+            "name": "Apomorphine",
+            "chembl_id": "CHEMBL3187985",
+            "query": "Apomorphine"
+          },
+          {
+            "name": "Apraclonidine",
+            "chembl_id": "CHEMBL1200379",
+            "query": "Apraclonidine"
+          },
+          {
+            "name": "Apremilast",
+            "chembl_id": "CHEMBL514800",
+            "query": "Apremilast"
+          },
+          {
+            "name": "Aprepitant",
+            "chembl_id": "CHEMBL1471",
+            "query": "Aprepitant"
+          },
+          {
+            "name": "Argatroban",
+            "chembl_id": "CHEMBL1166",
+            "query": "Argatroban"
+          },
+          {
+            "name": "Aspirin",
+            "chembl_id": "CHEMBL25",
+            "query": "Aspirin"
+          },
+          {
+            "name": "Atenolol",
+            "chembl_id": "CHEMBL24",
+            "query": "Atenolol"
+          },
+          {
+            "name": "Atomoxetine",
+            "chembl_id": "CHEMBL1702",
+            "query": "Atomoxetine"
+          },
+          {
+            "name": "Atosiban",
+            "chembl_id": "CHEMBL382301",
+            "query": "Atosiban"
+          },
+          {
+            "name": "Atovaquone",
+            "chembl_id": "CHEMBL1450",
+            "query": "Atovaquone"
+          },
+          {
+            "name": "Atracurium",
+            "chembl_id": "CHEMBL1200527",
+            "query": "Atracurium"
+          },
+          {
+            "name": "Atropine",
+            "chembl_id": "CHEMBL2146146",
+            "query": "Atropine"
+          },
+          {
+            "name": "Avanafil",
+            "chembl_id": "CHEMBL1963681",
+            "query": "Avanafil"
+          },
+          {
+            "name": "Axitinib",
+            "chembl_id": "CHEMBL1289926",
+            "query": "Axitinib"
+          },
+          {
+            "name": "Azathioprine",
+            "chembl_id": "CHEMBL1200400",
+            "query": "Azathioprine"
+          },
+          {
+            "name": "Azelastine",
+            "chembl_id": "CHEMBL1200809",
+            "query": "Azelastine"
+          },
+          {
+            "name": "Azithromycin",
+            "chembl_id": "CHEMBL529",
+            "query": "Azithromycin"
+          },
+          {
+            "name": "Aztreonam",
+            "chembl_id": "CHEMBL158",
+            "query": "Aztreonam"
+          },
+          {
+            "name": "Baclofen",
+            "chembl_id": "CHEMBL701",
+            "query": "Baclofen"
+          },
+          {
+            "name": "Bazedoxifene",
+            "chembl_id": "CHEMBL2106615",
+            "query": "Bazedoxifene"
+          },
+          {
+            "name": "Belinostat",
+            "chembl_id": "CHEMBL408513",
+            "query": "Belinostat"
+          },
+          {
+            "name": "Benazepril",
+            "chembl_id": "CHEMBL1694",
+            "query": "Benazepril"
+          },
+          {
+            "name": "Benzphetamine",
+            "chembl_id": "CHEMBL3544906",
+            "query": "Benzphetamine"
+          },
+          {
+            "name": "Benztropine",
+            "chembl_id": "CHEMBL1200383",
+            "query": "Benztropine"
+          },
+          {
+            "name": "Betaine",
+            "chembl_id": "CHEMBL95889",
+            "query": "Betaine"
+          },
+          {
+            "name": "Betamethasone",
+            "chembl_id": "CHEMBL632",
+            "query": "Betamethasone"
+          },
+          {
+            "name": "Betaxolol",
+            "chembl_id": "CHEMBL1691",
+            "query": "Betaxolol"
+          },
+          {
+            "name": "Bexarotene",
+            "chembl_id": "CHEMBL1023",
+            "query": "Bexarotene"
+          },
+          {
+            "name": "Bicalutamide",
+            "chembl_id": "CHEMBL409",
+            "query": "Bicalutamide"
+          },
+          {
+            "name": "Bimatoprost",
+            "chembl_id": "CHEMBL1200963",
+            "query": "Bimatoprost"
+          },
+          {
+            "name": "Bisoprolol",
+            "chembl_id": "CHEMBL1472989",
+            "query": "Bisoprolol"
+          },
+          {
+            "name": "Boceprevir",
+            "chembl_id": "CHEMBL218394",
+            "query": "Boceprevir"
+          },
+          {
+            "name": "Bortezomib",
+            "chembl_id": "CHEMBL325041",
+            "query": "Bortezomib"
+          },
+          {
+            "name": "Bosentan",
+            "chembl_id": "CHEMBL957",
+            "query": "Bosentan"
+          },
+          {
+            "name": "Bosutinib",
+            "chembl_id": "CHEMBL2095206",
+            "query": "Bosutinib"
+          },
+          {
+            "name": "Bretylium",
+            "chembl_id": "CHEMBL1095292",
+            "query": "Bretylium"
+          },
+          {
+            "name": "Brimonidine",
+            "chembl_id": "CHEMBL1200389",
+            "query": "Brimonidine"
+          },
+          {
+            "name": "Brinzolamide",
+            "chembl_id": "CHEMBL220491",
+            "query": "Brinzolamide"
+          },
+          {
+            "name": "Bromazepam",
+            "chembl_id": "CHEMBL277062",
+            "query": "Bromazepam"
+          },
+          {
+            "name": "Bromocriptine",
+            "chembl_id": "CHEMBL1200503",
+            "query": "Bromocriptine"
+          },
+          {
+            "name": "Budesonide",
+            "chembl_id": "CHEMBL1370",
+            "query": "Budesonide"
+          },
+          {
+            "name": "Bumetanide",
+            "chembl_id": "CHEMBL1072",
+            "query": "Bumetanide"
+          },
+          {
+            "name": "Bupivacaine",
+            "chembl_id": "CHEMBL1098",
+            "query": "Bupivacaine"
+          },
+          {
+            "name": "Buprenorphine",
+            "chembl_id": "CHEMBL2368861",
+            "query": "Buprenorphine"
+          },
+          {
+            "name": "Bupropion",
+            "chembl_id": "CHEMBL1201735",
+            "query": "Bupropion"
+          },
+          {
+            "name": "Buspirone",
+            "chembl_id": "CHEMBL1200399",
+            "query": "Buspirone"
+          },
+          {
+            "name": "Butabarbital",
+            "chembl_id": "CHEMBL1200982",
+            "query": "Butabarbital"
+          },
+          {
+            "name": "Butenafine",
+            "chembl_id": "CHEMBL1200397",
+            "query": "Butenafine"
+          },
+          {
+            "name": "Butoconazole",
+            "chembl_id": "CHEMBL1200398",
+            "query": "Butoconazole"
+          },
+          {
+            "name": "Butorphanol",
+            "chembl_id": "CHEMBL299400",
+            "query": "Butorphanol"
+          },
+          {
+            "name": "Cabazitaxel",
+            "chembl_id": "CHEMBL1201748",
+            "query": "Cabazitaxel"
+          },
+          {
+            "name": "Cabergoline",
+            "chembl_id": "CHEMBL1201087",
+            "query": "Cabergoline"
+          },
+          {
+            "name": "Caffeine",
+            "chembl_id": "CHEMBL113",
+            "query": "Caffeine"
+          },
+          {
+            "name": "Capecitabine",
+            "chembl_id": "CHEMBL1773",
+            "query": "Capecitabine"
+          },
+          {
+            "name": "Capreomycin",
+            "chembl_id": "CHEMBL2218913",
+            "query": "Capreomycin"
+          },
+          {
+            "name": "Capsaicin",
+            "chembl_id": "CHEMBL294199",
+            "query": "Capsaicin"
+          },
+          {
+            "name": "Carbachol",
+            "chembl_id": "CHEMBL14",
+            "query": "Carbachol"
+          },
+          {
+            "name": "Carbidopa",
+            "chembl_id": "CHEMBL1200748",
+            "query": "Carbidopa"
+          },
+          {
+            "name": "Carbimazole",
+            "chembl_id": "CHEMBL508102",
+            "query": "Carbimazole"
+          },
+          {
+            "name": "Carbinoxamine",
+            "chembl_id": "CHEMBL1200974",
+            "query": "Carbinoxamine"
+          },
+          {
+            "name": "Carfilzomib",
+            "chembl_id": "CHEMBL451887",
+            "query": "Carfilzomib"
+          },
+          {
+            "name": "Carteolol",
+            "chembl_id": "CHEMBL1201002",
+            "query": "Carteolol"
+          },
+          {
+            "name": "Carvedilol",
+            "chembl_id": "CHEMBL1201167",
+            "query": "Carvedilol"
+          },
+          {
+            "name": "Cefaclor",
+            "chembl_id": "CHEMBL1201018",
+            "query": "Cefaclor"
+          },
+          {
+            "name": "Cefadroxil",
+            "chembl_id": "CHEMBL1644",
+            "query": "Cefadroxil"
+          },
+          {
+            "name": "Cefazolin",
+            "chembl_id": "CHEMBL1200523",
+            "query": "Cefazolin"
+          },
+          {
+            "name": "Cefdinir",
+            "chembl_id": "CHEMBL927",
+            "query": "Cefdinir"
+          },
+          {
+            "name": "Cefixime",
+            "chembl_id": "CHEMBL1541",
+            "query": "Cefixime"
+          },
+          {
+            "name": "Cefotaxime",
+            "chembl_id": "CHEMBL1010",
+            "query": "Cefotaxime"
+          },
+          {
+            "name": "Cefoxitin",
+            "chembl_id": "CHEMBL1200530",
+            "query": "Cefoxitin"
+          },
+          {
+            "name": "Cefpodoxime",
+            "chembl_id": "CHEMBL1672",
+            "query": "Cefpodoxime"
+          },
+          {
+            "name": "Ceftazidime",
+            "chembl_id": "CHEMBL1200768",
+            "query": "Ceftazidime"
+          },
+          {
+            "name": "Ceftizoxime",
+            "chembl_id": "CHEMBL1201019",
+            "query": "Ceftizoxime"
+          },
+          {
+            "name": "Cephalexin",
+            "chembl_id": "CHEMBL1200366",
+            "query": "Cephalexin"
+          },
+          {
+            "name": "Cerivastatin",
+            "chembl_id": "CHEMBL1200563",
+            "query": "Cerivastatin"
+          },
+          {
+            "name": "Chloramphenicol",
+            "chembl_id": "CHEMBL130",
+            "query": "Chloramphenicol"
+          },
+          {
+            "name": "Chlordiazepoxide",
+            "chembl_id": "CHEMBL1200703",
+            "query": "Chlordiazepoxide"
+          },
+          {
+            "name": "Chlorpheniramine",
+            "chembl_id": "CHEMBL1659",
+            "query": "Chlorpheniramine"
+          },
+          {
+            "name": "Chlorpromazine",
+            "chembl_id": "CHEMBL1713",
+            "query": "Chlorpromazine"
+          },
+          {
+            "name": "Chlorthalidone",
+            "chembl_id": "CHEMBL1055",
+            "query": "Chlorthalidone"
+          },
+          {
+            "name": "Chlorzoxazone",
+            "chembl_id": "CHEMBL1371",
+            "query": "Chlorzoxazone"
+          },
+          {
+            "name": "Ciclesonide",
+            "chembl_id": "CHEMBL2040682",
+            "query": "Ciclesonide"
+          },
+          {
+            "name": "Cilostazol",
+            "chembl_id": "CHEMBL799",
+            "query": "Cilostazol"
+          },
+          {
+            "name": "Cimetidine",
+            "chembl_id": "CHEMBL1201051",
+            "query": "Cimetidine"
+          },
+          {
+            "name": "Cinacalcet",
+            "chembl_id": "CHEMBL1200776",
+            "query": "Cinacalcet"
+          },
+          {
+            "name": "Cinoxacin",
+            "chembl_id": "CHEMBL1208",
+            "query": "Cinoxacin"
+          },
+          {
+            "name": "Ciprofloxacin",
+            "chembl_id": "CHEMBL1202",
+            "query": "Ciprofloxacin"
+          },
+          {
+            "name": "Cisatracurium",
+            "chembl_id": "CHEMBL1200641",
+            "query": "Cisatracurium"
+          },
+          {
+            "name": "Citalopram",
+            "chembl_id": "CHEMBL1200781",
+            "query": "Citalopram"
+          },
+          {
+            "name": "Clarithromycin",
+            "chembl_id": "CHEMBL1741",
+            "query": "Clarithromycin"
+          },
+          {
+            "name": "Clemastine",
+            "chembl_id": "CHEMBL1200795",
+            "query": "Clemastine"
+          },
+          {
+            "name": "Clevidipine",
+            "chembl_id": "CHEMBL1237132",
+            "query": "Clevidipine"
+          },
+          {
+            "name": "Clindamycin",
+            "chembl_id": "CHEMBL3184512",
+            "query": "Clindamycin"
+          },
+          {
+            "name": "Clobazam",
+            "chembl_id": "CHEMBL70418",
+            "query": "Clobazam"
+          },
+          {
+            "name": "Clofarabine",
+            "chembl_id": "CHEMBL1750",
+            "query": "Clofarabine"
+          },
+          {
+            "name": "Clomipramine",
+            "chembl_id": "CHEMBL1200710",
+            "query": "Clomipramine"
+          },
+          {
+            "name": "Clonidine",
+            "chembl_id": "CHEMBL134",
+            "query": "Clonidine"
+          },
+          {
+            "name": "Clotrimazole",
+            "chembl_id": "CHEMBL104",
+            "query": "Clotrimazole"
+          },
+          {
+            "name": "Cobicistat",
+            "chembl_id": "CHEMBL2095208",
+            "query": "Cobicistat"
+          },
+          {
+            "name": "Codeine",
+            "chembl_id": "CHEMBL4297091",
+            "query": "Codeine"
+          },
+          {
+            "name": "Colchicine",
+            "chembl_id": "CHEMBL107",
+            "query": "Colchicine"
+          },
+          {
+            "name": "Conivaptan",
+            "chembl_id": "CHEMBL1201108",
+            "query": "Conivaptan"
+          },
+          {
+            "name": "Cortisone",
+            "chembl_id": "CHEMBL1650",
+            "query": "Cortisone"
+          },
+          {
+            "name": "Cosyntropin",
+            "chembl_id": "CHEMBL2103784",
+            "query": "Cosyntropin"
+          },
+          {
+            "name": "Crizotinib",
+            "chembl_id": "CHEMBL601719",
+            "query": "Crizotinib"
+          },
+          {
+            "name": "Cyclizine",
+            "chembl_id": "CHEMBL1200497",
+            "query": "Cyclizine"
+          },
+          {
+            "name": "Cyclobenzaprine",
+            "chembl_id": "CHEMBL1200636",
+            "query": "Cyclobenzaprine"
+          },
+          {
+            "name": "Cyclopentolate",
+            "chembl_id": "CHEMBL1200473",
+            "query": "Cyclopentolate"
+          },
+          {
+            "name": "Cyproheptadine",
+            "chembl_id": "CHEMBL1716",
+            "query": "Cyproheptadine"
+          },
+          {
+            "name": "Cytarabine",
+            "chembl_id": "CHEMBL803",
+            "query": "Cytarabine"
+          },
+          {
+            "name": "Danazol",
+            "chembl_id": "CHEMBL1479",
+            "query": "Danazol"
+          },
+          {
+            "name": "Dapsone",
+            "chembl_id": "CHEMBL1043",
+            "query": "Dapsone"
+          },
+          {
+            "name": "Darifenacin",
+            "chembl_id": "CHEMBL1200935",
+            "query": "Darifenacin"
+          },
+          {
+            "name": "Dasatinib",
+            "chembl_id": "CHEMBL1421",
+            "query": "Dasatinib"
+          },
+          {
+            "name": "Degarelix",
+            "chembl_id": "CHEMBL2028987",
+            "query": "Degarelix"
+          },
+          {
+            "name": "Demeclocycline",
+            "chembl_id": "CHEMBL1200474",
+            "query": "Demeclocycline"
+          },
+          {
+            "name": "Desflurane",
+            "chembl_id": "CHEMBL1200733",
+            "query": "Desflurane"
+          },
+          {
+            "name": "Desipramine",
+            "chembl_id": "CHEMBL1696",
+            "query": "Desipramine"
+          },
+          {
+            "name": "Desloratadine",
+            "chembl_id": "CHEMBL1172",
+            "query": "Desloratadine"
+          },
+          {
+            "name": "Desmopressin",
+            "chembl_id": "CHEMBL1200556",
+            "query": "Desmopressin"
+          },
+          {
+            "name": "Desogestrel",
+            "chembl_id": "CHEMBL1533",
+            "query": "Desogestrel"
+          },
+          {
+            "name": "Desonide",
+            "chembl_id": "CHEMBL1201109",
+            "query": "Desonide"
+          },
+          {
+            "name": "Desoximetasone",
+            "chembl_id": "CHEMBL1766",
+            "query": "Desoximetasone"
+          },
+          {
+            "name": "Dexamethasone",
+            "chembl_id": "CHEMBL384467",
+            "query": "Dexamethasone"
+          },
+          {
+            "name": "Dexmedetomidine",
+            "chembl_id": "CHEMBL2106195",
+            "query": "Dexmedetomidine"
+          },
+          {
+            "name": "Dexrazoxane",
+            "chembl_id": "CHEMBL1200778",
+            "query": "Dexrazoxane"
+          },
+          {
+            "name": "Dextromethorphan",
+            "chembl_id": "CHEMBL1256818",
+            "query": "Dextromethorphan"
+          },
+          {
+            "name": "Diazepam",
+            "chembl_id": "CHEMBL12",
+            "query": "Diazepam"
+          },
+          {
+            "name": "Diazoxide",
+            "chembl_id": "CHEMBL181",
+            "query": "Diazoxide"
+          },
+          {
+            "name": "Dichlorphenamide",
+            "chembl_id": "CHEMBL17",
+            "query": "Dichlorphenamide"
+          },
+          {
+            "name": "Diclofenac",
+            "chembl_id": "CHEMBL1034",
+            "query": "Diclofenac"
+          },
+          {
+            "name": "Dicloxacillin",
+            "chembl_id": "CHEMBL1200701",
+            "query": "Dicloxacillin"
+          },
+          {
+            "name": "Didanosine",
+            "chembl_id": "CHEMBL1460",
+            "query": "Didanosine"
+          },
+          {
+            "name": "Diflunisal",
+            "chembl_id": "CHEMBL898",
+            "query": "Diflunisal"
+          },
+          {
+            "name": "Digoxin",
+            "chembl_id": "CHEMBL1751",
+            "query": "Digoxin"
+          },
+          {
+            "name": "Dihydroergotamine",
+            "chembl_id": "CHEMBL1200517",
+            "query": "Dihydroergotamine"
+          },
+          {
+            "name": "Dimenhydrinate",
+            "chembl_id": "CHEMBL1200406",
+            "query": "Dimenhydrinate"
+          },
+          {
+            "name": "Dipivefrin",
+            "chembl_id": "CHEMBL1200833",
+            "query": "Dipivefrin"
+          },
+          {
+            "name": "Dipyridamole",
+            "chembl_id": "CHEMBL932",
+            "query": "Dipyridamole"
+          },
+          {
+            "name": "Disopyramide",
+            "chembl_id": "CHEMBL1201020",
+            "query": "Disopyramide"
+          },
+          {
+            "name": "Disulfiram",
+            "chembl_id": "CHEMBL964",
+            "query": "Disulfiram"
+          },
+          {
+            "name": "Dobutamine",
+            "chembl_id": "CHEMBL1200418",
+            "query": "Dobutamine"
+          },
+          {
+            "name": "Docetaxel",
+            "chembl_id": "CHEMBL3545252",
+            "query": "Docetaxel"
+          },
+          {
+            "name": "Dofetilide",
+            "chembl_id": "CHEMBL473",
+            "query": "Dofetilide"
+          },
+          {
+            "name": "Dolasetron",
+            "chembl_id": "CHEMBL2368924",
+            "query": "Dolasetron"
+          },
+          {
+            "name": "Dolutegravir",
+            "chembl_id": "CHEMBL1213165",
+            "query": "Dolutegravir"
+          },
+          {
+            "name": "Domperidone",
+            "chembl_id": "CHEMBL219916",
+            "query": "Domperidone"
+          },
+          {
+            "name": "Donepezil",
+            "chembl_id": "CHEMBL1678",
+            "query": "Donepezil"
+          },
+          {
+            "name": "Dopamine",
+            "chembl_id": "CHEMBL1557",
+            "query": "Dopamine"
+          },
+          {
+            "name": "Doripenem",
+            "chembl_id": "CHEMBL4303454",
+            "query": "Doripenem"
+          },
+          {
+            "name": "Dorzolamide",
+            "chembl_id": "CHEMBL1201162",
+            "query": "Dorzolamide"
+          },
+          {
+            "name": "Doxazosin",
+            "chembl_id": "CHEMBL1200561",
+            "query": "Doxazosin"
+          },
+          {
+            "name": "Doxercalciferol",
+            "chembl_id": "CHEMBL1200810",
+            "query": "Doxercalciferol"
+          },
+          {
+            "name": "Doxorubicin",
+            "chembl_id": "CHEMBL359744",
+            "query": "Doxorubicin"
+          },
+          {
+            "name": "Doxycycline",
+            "chembl_id": "CHEMBL1200699",
+            "query": "Doxycycline"
+          },
+          {
+            "name": "Dronedarone",
+            "chembl_id": "CHEMBL1201729",
+            "query": "Dronedarone"
+          },
+          {
+            "name": "Drospirenone",
+            "chembl_id": "CHEMBL1509",
+            "query": "Drospirenone"
+          },
+          {
+            "name": "Dutasteride",
+            "chembl_id": "CHEMBL1200969",
+            "query": "Dutasteride"
+          },
+          {
+            "name": "Dyphylline",
+            "chembl_id": "CHEMBL1752",
+            "query": "Dyphylline"
+          },
+          {
+            "name": "Echothiophate",
+            "chembl_id": "CHEMBL1200367",
+            "query": "Echothiophate"
+          },
+          {
+            "name": "Econazole",
+            "chembl_id": "CHEMBL1201049",
+            "query": "Econazole"
+          },
+          {
+            "name": "Efavirenz",
+            "chembl_id": "CHEMBL223228",
+            "query": "Efavirenz"
+          },
+          {
+            "name": "Efinaconazole",
+            "chembl_id": "CHEMBL2103877",
+            "query": "Efinaconazole"
+          },
+          {
+            "name": "Eletriptan",
+            "chembl_id": "CHEMBL1201003",
+            "query": "Eletriptan"
+          },
+          {
+            "name": "Elvitegravir",
+            "chembl_id": "CHEMBL204656",
+            "query": "Elvitegravir"
+          },
+          {
+            "name": "Emtricitabine",
+            "chembl_id": "CHEMBL885",
+            "query": "Emtricitabine"
+          },
+          {
+            "name": "Enflurane",
+            "chembl_id": "CHEMBL1257",
+            "query": "Enflurane"
+          },
+          {
+            "name": "Enfuvirtide",
+            "chembl_id": "CHEMBL525076",
+            "query": "Enfuvirtide"
+          },
+          {
+            "name": "Entacapone",
+            "chembl_id": "CHEMBL953",
+            "query": "Entacapone"
+          },
+          {
+            "name": "Entecavir",
+            "chembl_id": "CHEMBL5314362",
+            "query": "Entecavir"
+          },
+          {
+            "name": "Ephedrine",
+            "chembl_id": "CHEMBL1523964",
+            "query": "Ephedrine"
+          },
+          {
+            "name": "Eplerenone",
+            "chembl_id": "CHEMBL1095097",
+            "query": "Eplerenone"
+          },
+          {
+            "name": "Eprosartan",
+            "chembl_id": "CHEMBL1200987",
+            "query": "Eprosartan"
+          },
+          {
+            "name": "Eptifibatide",
+            "chembl_id": "CHEMBL1174",
+            "query": "Eptifibatide"
+          },
+          {
+            "name": "Ergotamine",
+            "chembl_id": "CHEMBL2448612",
+            "query": "Ergotamine"
+          },
+          {
+            "name": "Eribulin",
+            "chembl_id": "CHEMBL1683544",
+            "query": "Eribulin"
+          },
+          {
+            "name": "Erlotinib",
+            "chembl_id": "CHEMBL1079742",
+            "query": "Erlotinib"
+          },
+          {
+            "name": "Ertapenem",
+            "chembl_id": "CHEMBL1232",
+            "query": "Ertapenem"
+          },
+          {
+            "name": "Erythromycin",
+            "chembl_id": "CHEMBL1200506",
+            "query": "Erythromycin"
+          },
+          {
+            "name": "Eslicarbazepine",
+            "chembl_id": "CHEMBL87992",
+            "query": "Eslicarbazepine"
+          },
+          {
+            "name": "Esmolol",
+            "chembl_id": "CHEMBL1201115",
+            "query": "Esmolol"
+          },
+          {
+            "name": "Esomeprazole",
+            "chembl_id": "CHEMBL1200470",
+            "query": "Esomeprazole"
+          },
+          {
+            "name": "Estazolam",
+            "chembl_id": "CHEMBL285674",
+            "query": "Estazolam"
+          },
+          {
+            "name": "Estradiol",
+            "chembl_id": "CHEMBL1511",
+            "query": "Estradiol"
+          },
+          {
+            "name": "Estramustine",
+            "chembl_id": "CHEMBL1200721",
+            "query": "Estramustine"
+          },
+          {
+            "name": "Estriol",
+            "chembl_id": "CHEMBL193482",
+            "query": "Estriol"
+          },
+          {
+            "name": "Estrone",
+            "chembl_id": "CHEMBL1405",
+            "query": "Estrone"
+          },
+          {
+            "name": "Ethambutol",
+            "chembl_id": "CHEMBL3140361",
+            "query": "Ethambutol"
+          },
+          {
+            "name": "Ethionamide",
+            "chembl_id": "CHEMBL1441",
+            "query": "Ethionamide"
+          },
+          {
+            "name": "Etomidate",
+            "chembl_id": "CHEMBL681",
+            "query": "Etomidate"
+          },
+          {
+            "name": "Etoposide",
+            "chembl_id": "CHEMBL44657",
+            "query": "Etoposide"
+          },
+          {
+            "name": "Etravirine",
+            "chembl_id": "CHEMBL308954",
+            "query": "Etravirine"
+          },
+          {
+            "name": "Everolimus",
+            "chembl_id": "CHEMBL1908360",
+            "query": "Everolimus"
+          },
+          {
+            "name": "Exemestane",
+            "chembl_id": "CHEMBL1200374",
+            "query": "Exemestane"
+          },
+          {
+            "name": "Famciclovir",
+            "chembl_id": "CHEMBL880",
+            "query": "Famciclovir"
+          },
+          {
+            "name": "Famotidine",
+            "chembl_id": "CHEMBL902",
+            "query": "Famotidine"
+          },
+          {
+            "name": "Febuxostat",
+            "chembl_id": "CHEMBL1164729",
+            "query": "Febuxostat"
+          },
+          {
+            "name": "Felodipine",
+            "chembl_id": "CHEMBL1480",
+            "query": "Felodipine"
+          },
+          {
+            "name": "Fenoldopam",
+            "chembl_id": "CHEMBL1026",
+            "query": "Fenoldopam"
+          },
+          {
+            "name": "Fentanyl",
+            "chembl_id": "CHEMBL1201159",
+            "query": "Fentanyl"
+          },
+          {
+            "name": "Fexofenadine",
+            "chembl_id": "CHEMBL1200618",
+            "query": "Fexofenadine"
+          },
+          {
+            "name": "Fidaxomicin",
+            "chembl_id": "CHEMBL1255800",
+            "query": "Fidaxomicin"
+          },
+          {
+            "name": "Finasteride",
+            "chembl_id": "CHEMBL710",
+            "query": "Finasteride"
+          },
+          {
+            "name": "Flavoxate",
+            "chembl_id": "CHEMBL1200875",
+            "query": "Flavoxate"
+          },
+          {
+            "name": "Flecainide",
+            "chembl_id": "CHEMBL1200822",
+            "query": "Flecainide"
+          },
+          {
+            "name": "Fluconazole",
+            "chembl_id": "CHEMBL106",
+            "query": "Fluconazole"
+          },
+          {
+            "name": "Fludarabine",
+            "chembl_id": "CHEMBL1096882",
+            "query": "Fludarabine"
+          },
+          {
+            "name": "Fludrocortisone",
+            "chembl_id": "CHEMBL1201010",
+            "query": "Fludrocortisone"
+          },
+          {
+            "name": "Flumazenil",
+            "chembl_id": "CHEMBL407",
+            "query": "Flumazenil"
+          },
+          {
+            "name": "Flunisolide",
+            "chembl_id": "CHEMBL1512",
+            "query": "Flunisolide"
+          },
+          {
+            "name": "Flunitrazepam",
+            "chembl_id": "CHEMBL13280",
+            "query": "Flunitrazepam"
+          },
+          {
+            "name": "Fluocinonide",
+            "chembl_id": "CHEMBL1501",
+            "query": "Fluocinonide"
+          },
+          {
+            "name": "Fluorometholone",
+            "chembl_id": "CHEMBL1201064",
+            "query": "Fluorometholone"
+          },
+          {
+            "name": "Fluoxetine",
+            "chembl_id": "CHEMBL1201082",
+            "query": "Fluoxetine"
+          },
+          {
+            "name": "Fluoxymesterone",
+            "chembl_id": "CHEMBL1445",
+            "query": "Fluoxymesterone"
+          },
+          {
+            "name": "Fluphenazine",
+            "chembl_id": "CHEMBL1448187",
+            "query": "Fluphenazine"
+          },
+          {
+            "name": "Flurazepam",
+            "chembl_id": "CHEMBL3989724",
+            "query": "Flurazepam"
+          },
+          {
+            "name": "Flurbiprofen",
+            "chembl_id": "CHEMBL3989754",
+            "query": "Flurbiprofen"
+          },
+          {
+            "name": "Flutamide",
+            "chembl_id": "CHEMBL806",
+            "query": "Flutamide"
+          },
+          {
+            "name": "Fluvastatin",
+            "chembl_id": "CHEMBL2218894",
+            "query": "Fluvastatin"
+          },
+          {
+            "name": "Fluvoxamine",
+            "chembl_id": "CHEMBL1409",
+            "query": "Fluvoxamine"
+          },
+          {
+            "name": "Fondaparinux",
+            "chembl_id": "CHEMBL1200644",
+            "query": "Fondaparinux"
+          },
+          {
+            "name": "Fosamprenavir",
+            "chembl_id": "CHEMBL1200734",
+            "query": "Fosamprenavir"
+          },
+          {
+            "name": "Fosinopril",
+            "chembl_id": "CHEMBL3039596",
+            "query": "Fosinopril"
+          },
+          {
+            "name": "Furosemide",
+            "chembl_id": "CHEMBL35",
+            "query": "Furosemide"
+          },
+          {
+            "name": "Gabapentin",
+            "chembl_id": "CHEMBL940",
+            "query": "Gabapentin"
+          },
+          {
+            "name": "Galantamine",
+            "chembl_id": "CHEMBL1555",
+            "query": "Galantamine"
+          },
+          {
+            "name": "Ganciclovir",
+            "chembl_id": "CHEMBL1200850",
+            "query": "Ganciclovir"
+          },
+          {
+            "name": "Gatifloxacin",
+            "chembl_id": "CHEMBL31",
+            "query": "Gatifloxacin"
+          },
+          {
+            "name": "Gefitinib",
+            "chembl_id": "CHEMBL939",
+            "query": "Gefitinib"
+          },
+          {
+            "name": "Gemcitabine",
+            "chembl_id": "CHEMBL1637",
+            "query": "Gemcitabine"
+          },
+          {
+            "name": "Gemifloxacin",
+            "chembl_id": "CHEMBL1200621",
+            "query": "Gemifloxacin"
+          },
+          {
+            "name": "Goserelin",
+            "chembl_id": "CHEMBL1200501",
+            "query": "Goserelin"
+          },
+          {
+            "name": "Granisetron",
+            "chembl_id": "CHEMBL1237080",
+            "query": "Granisetron"
+          },
+          {
+            "name": "Griseofulvin",
+            "chembl_id": "CHEMBL562",
+            "query": "Griseofulvin"
+          },
+          {
+            "name": "Guanfacine",
+            "chembl_id": "CHEMBL1200494",
+            "query": "Guanfacine"
+          },
+          {
+            "name": "Halcinonide",
+            "chembl_id": "CHEMBL1200845",
+            "query": "Halcinonide"
+          },
+          {
+            "name": "Haloperidol",
+            "chembl_id": "CHEMBL4297147",
+            "query": "Haloperidol"
+          },
+          {
+            "name": "Hexachlorophene",
+            "chembl_id": "CHEMBL496",
+            "query": "Hexachlorophene"
+          },
+          {
+            "name": "Histrelin",
+            "chembl_id": "CHEMBL1200509",
+            "query": "Histrelin"
+          },
+          {
+            "name": "Hydrochlorothiazide",
+            "chembl_id": "CHEMBL435",
+            "query": "Hydrochlorothiazide"
+          },
+          {
+            "name": "Hydrocortisone",
+            "chembl_id": "CHEMBL389621",
+            "query": "Hydrocortisone"
+          },
+          {
+            "name": "Hydroflumethiazide",
+            "chembl_id": "CHEMBL1763",
+            "query": "Hydroflumethiazide"
+          },
+          {
+            "name": "Hydromorphone",
+            "chembl_id": "CHEMBL1237055",
+            "query": "Hydromorphone"
+          },
+          {
+            "name": "Hydroxyurea",
+            "chembl_id": "CHEMBL467",
+            "query": "Hydroxyurea"
+          },
+          {
+            "name": "Hydroxyzine",
+            "chembl_id": "CHEMBL1200467",
+            "query": "Hydroxyzine"
+          },
+          {
+            "name": "Ibandronate",
+            "chembl_id": "CHEMBL3989569",
+            "query": "Ibandronate"
+          },
+          {
+            "name": "Ibutilide",
+            "chembl_id": "CHEMBL2355456",
+            "query": "Ibutilide"
+          },
+          {
+            "name": "Iloprost",
+            "chembl_id": "CHEMBL494",
+            "query": "Iloprost"
+          },
+          {
+            "name": "Imatinib",
+            "chembl_id": "CHEMBL1642",
+            "query": "Imatinib"
+          },
+          {
+            "name": "Imiquimod",
+            "chembl_id": "CHEMBL1282",
+            "query": "Imiquimod"
+          },
+          {
+            "name": "Indapamide",
+            "chembl_id": "CHEMBL406",
+            "query": "Indapamide"
+          },
+          {
+            "name": "Indomethacin",
+            "chembl_id": "CHEMBL3989410",
+            "query": "Indomethacin"
+          },
+          {
+            "name": "Irinotecan",
+            "chembl_id": "CHEMBL3989514",
+            "query": "Irinotecan"
+          },
+          {
+            "name": "Isoflurane",
+            "chembl_id": "CHEMBL1256",
+            "query": "Isoflurane"
+          },
+          {
+            "name": "Isoniazid",
+            "chembl_id": "CHEMBL64",
+            "query": "Isoniazid"
+          },
+          {
+            "name": "Isoproterenol",
+            "chembl_id": "CHEMBL1711",
+            "query": "Isoproterenol"
+          },
+          {
+            "name": "Isradipine",
+            "chembl_id": "CHEMBL1648",
+            "query": "Isradipine"
+          },
+          {
+            "name": "Itraconazole",
+            "chembl_id": "CHEMBL64391",
+            "query": "Itraconazole"
+          },
+          {
+            "name": "Ivabradine",
+            "chembl_id": "CHEMBL2145077",
+            "query": "Ivabradine"
+          },
+          {
+            "name": "Ivacaftor",
+            "chembl_id": "CHEMBL2010601",
+            "query": "Ivacaftor"
+          },
+          {
+            "name": "Ixabepilone",
+            "chembl_id": "CHEMBL1201752",
+            "query": "Ixabepilone"
+          },
+          {
+            "name": "Ketamine",
+            "chembl_id": "CHEMBL1714",
+            "query": "Ketamine"
+          },
+          {
+            "name": "Ketoconazole",
+            "chembl_id": "CHEMBL157101",
+            "query": "Ketoconazole"
+          },
+          {
+            "name": "Ketotifen",
+            "chembl_id": "CHEMBL1633",
+            "query": "Ketotifen"
+          },
+          {
+            "name": "Labetalol",
+            "chembl_id": "CHEMBL1200323",
+            "query": "Labetalol"
+          },
+          {
+            "name": "Lamivudine",
+            "chembl_id": "CHEMBL141",
+            "query": "Lamivudine"
+          },
+          {
+            "name": "Lanreotide",
+            "chembl_id": "CHEMBL1201184",
+            "query": "Lanreotide"
+          },
+          {
+            "name": "Lansoprazole",
+            "chembl_id": "CHEMBL480",
+            "query": "Lansoprazole"
+          },
+          {
+            "name": "Lasofoxifene",
+            "chembl_id": "CHEMBL328190",
+            "query": "Lasofoxifene"
+          },
+          {
+            "name": "Latanoprost",
+            "chembl_id": "CHEMBL1051",
+            "query": "Latanoprost"
+          },
+          {
+            "name": "Leflunomide",
+            "chembl_id": "CHEMBL960",
+            "query": "Leflunomide"
+          },
+          {
+            "name": "Lenalidomide",
+            "chembl_id": "CHEMBL6068337",
+            "query": "Lenalidomide"
+          },
+          {
+            "name": "Letrozole",
+            "chembl_id": "CHEMBL1444",
+            "query": "Letrozole"
+          },
+          {
+            "name": "Levobunolol",
+            "chembl_id": "CHEMBL1201177",
+            "query": "Levobunolol"
+          },
+          {
+            "name": "Levocabastine",
+            "chembl_id": "CHEMBL1237102",
+            "query": "Levocabastine"
+          },
+          {
+            "name": "Levonorgestrel",
+            "chembl_id": "CHEMBL1389",
+            "query": "Levonorgestrel"
+          },
+          {
+            "name": "Lidocaine",
+            "chembl_id": "CHEMBL1200409",
+            "query": "Lidocaine"
+          },
+          {
+            "name": "Linaclotide",
+            "chembl_id": "CHEMBL3301675",
+            "query": "Linaclotide"
+          },
+          {
+            "name": "Lincomycin",
+            "chembl_id": "CHEMBL1447",
+            "query": "Lincomycin"
+          },
+          {
+            "name": "Lindane",
+            "chembl_id": "CHEMBL15891",
+            "query": "Lindane"
+          },
+          {
+            "name": "Linezolid",
+            "chembl_id": "CHEMBL126",
+            "query": "Linezolid"
+          },
+          {
+            "name": "Lomefloxacin",
+            "chembl_id": "CHEMBL1728",
+            "query": "Lomefloxacin"
+          },
+          {
+            "name": "Lomitapide",
+            "chembl_id": "CHEMBL2105662",
+            "query": "Lomitapide"
+          },
+          {
+            "name": "Loperamide",
+            "chembl_id": "CHEMBL1707",
+            "query": "Loperamide"
+          },
+          {
+            "name": "Loratadine",
+            "chembl_id": "CHEMBL998",
+            "query": "Loratadine"
+          },
+          {
+            "name": "Lorazepam",
+            "chembl_id": "CHEMBL580",
+            "query": "Lorazepam"
+          },
+          {
+            "name": "Lorcaserin",
+            "chembl_id": "CHEMBL2095211",
+            "query": "Lorcaserin"
+          },
+          {
+            "name": "Loxapine",
+            "chembl_id": "CHEMBL1201060",
+            "query": "Loxapine"
+          },
+          {
+            "name": "Lubiprostone",
+            "chembl_id": "CHEMBL1201134",
+            "query": "Lubiprostone"
+          },
+          {
+            "name": "Luliconazole",
+            "chembl_id": "CHEMBL2105689",
+            "query": "Luliconazole"
+          },
+          {
+            "name": "Macitentan",
+            "chembl_id": "CHEMBL2103873",
+            "query": "Macitentan"
+          },
+          {
+            "name": "Mafenide",
+            "chembl_id": "CHEMBL1201161",
+            "query": "Mafenide"
+          },
+          {
+            "name": "Malathion",
+            "chembl_id": "CHEMBL1200468",
+            "query": "Malathion"
+          },
+          {
+            "name": "Maprotiline",
+            "chembl_id": "CHEMBL1237135",
+            "query": "Maprotiline"
+          },
+          {
+            "name": "Maraviroc",
+            "chembl_id": "CHEMBL256907",
+            "query": "Maraviroc"
+          },
+          {
+            "name": "Mebendazole",
+            "chembl_id": "CHEMBL685",
+            "query": "Mebendazole"
+          },
+          {
+            "name": "Mecamylamine",
+            "chembl_id": "CHEMBL1237082",
+            "query": "Mecamylamine"
+          },
+          {
+            "name": "Meclofenamate",
+            "chembl_id": "CHEMBL1562610",
+            "query": "Meclofenamate"
+          },
+          {
+            "name": "Medroxyprogesterone",
+            "chembl_id": "CHEMBL717",
+            "query": "Medroxyprogesterone"
+          },
+          {
+            "name": "Medrysone",
+            "chembl_id": "CHEMBL1201173",
+            "query": "Medrysone"
+          },
+          {
+            "name": "Megestrol",
+            "chembl_id": "CHEMBL1201139",
+            "query": "Megestrol"
+          },
+          {
+            "name": "Melatonin",
+            "chembl_id": "CHEMBL45",
+            "query": "Melatonin"
+          },
+          {
+            "name": "Memantine",
+            "chembl_id": "CHEMBL1699",
+            "query": "Memantine"
+          },
+          {
+            "name": "Meperidine",
+            "chembl_id": "CHEMBL1701",
+            "query": "Meperidine"
+          },
+          {
+            "name": "Meprobamate",
+            "chembl_id": "CHEMBL979",
+            "query": "Meprobamate"
+          },
+          {
+            "name": "Meropenem",
+            "chembl_id": "CHEMBL127",
+            "query": "Meropenem"
+          },
+          {
+            "name": "Metaproterenol",
+            "chembl_id": "CHEMBL1568057",
+            "query": "Metaproterenol"
+          },
+          {
+            "name": "Methacholine",
+            "chembl_id": "CHEMBL1200764",
+            "query": "Methacholine"
+          },
+          {
+            "name": "Methadone",
+            "chembl_id": "CHEMBL1200825",
+            "query": "Methadone"
+          },
+          {
+            "name": "Methamphetamine",
+            "chembl_id": "CHEMBL1200952",
+            "query": "Methamphetamine"
+          },
+          {
+            "name": "Methazolamide",
+            "chembl_id": "CHEMBL19",
+            "query": "Methazolamide"
+          },
+          {
+            "name": "Methimazole",
+            "chembl_id": "CHEMBL1515",
+            "query": "Methimazole"
+          },
+          {
+            "name": "Methocarbamol",
+            "chembl_id": "CHEMBL1201117",
+            "query": "Methocarbamol"
+          },
+          {
+            "name": "Methohexital",
+            "chembl_id": "CHEMBL30219",
+            "query": "Methohexital"
+          },
+          {
+            "name": "Methotrexate",
+            "chembl_id": "CHEMBL3244648",
+            "query": "Methotrexate"
+          },
+          {
+            "name": "Methyclothiazide",
+            "chembl_id": "CHEMBL1577",
+            "query": "Methyclothiazide"
+          },
+          {
+            "name": "Methyldopa",
+            "chembl_id": "CHEMBL459",
+            "query": "Methyldopa"
+          },
+          {
+            "name": "Methylphenidate",
+            "chembl_id": "CHEMBL1722",
+            "query": "Methylphenidate"
+          },
+          {
+            "name": "Methylprednisolone",
+            "chembl_id": "CHEMBL650",
+            "query": "Methylprednisolone"
+          },
+          {
+            "name": "Methyltestosterone",
+            "chembl_id": "CHEMBL1395",
+            "query": "Methyltestosterone"
+          },
+          {
+            "name": "Metipranolol",
+            "chembl_id": "CHEMBL1200947",
+            "query": "Metipranolol"
+          },
+          {
+            "name": "Metoclopramide",
+            "chembl_id": "CHEMBL1200940",
+            "query": "Metoclopramide"
+          },
+          {
+            "name": "Metolazone",
+            "chembl_id": "CHEMBL878",
+            "query": "Metolazone"
+          },
+          {
+            "name": "Metyrapone",
+            "chembl_id": "CHEMBL934",
+            "query": "Metyrapone"
+          },
+          {
+            "name": "Mexiletine",
+            "chembl_id": "CHEMBL1200606",
+            "query": "Mexiletine"
+          },
+          {
+            "name": "Miconazole",
+            "chembl_id": "CHEMBL1559",
+            "query": "Miconazole"
+          },
+          {
+            "name": "Midazolam",
+            "chembl_id": "CHEMBL1200420",
+            "query": "Midazolam"
+          },
+          {
+            "name": "Midodrine",
+            "chembl_id": "CHEMBL1200461",
+            "query": "Midodrine"
+          },
+          {
+            "name": "Mifepristone",
+            "chembl_id": "CHEMBL1276308",
+            "query": "Mifepristone"
+          },
+          {
+            "name": "Miglustat",
+            "chembl_id": "CHEMBL1029",
+            "query": "Miglustat"
+          },
+          {
+            "name": "Milrinone",
+            "chembl_id": "CHEMBL1200977",
+            "query": "Milrinone"
+          },
+          {
+            "name": "Minocycline",
+            "chembl_id": "CHEMBL1200881",
+            "query": "Minocycline"
+          },
+          {
+            "name": "Minoxidil",
+            "chembl_id": "CHEMBL802",
+            "query": "Minoxidil"
+          },
+          {
+            "name": "Mirabegron",
+            "chembl_id": "CHEMBL2095212",
+            "query": "Mirabegron"
+          },
+          {
+            "name": "Misoprostol",
+            "chembl_id": "CHEMBL606",
+            "query": "Misoprostol"
+          },
+          {
+            "name": "Mitotane",
+            "chembl_id": "CHEMBL1670",
+            "query": "Mitotane"
+          },
+          {
+            "name": "Mitoxantrone",
+            "chembl_id": "CHEMBL1417019",
+            "query": "Mitoxantrone"
+          },
+          {
+            "name": "Modafinil",
+            "chembl_id": "CHEMBL1373",
+            "query": "Modafinil"
+          },
+          {
+            "name": "Molindone",
+            "chembl_id": "CHEMBL1200419",
+            "query": "Molindone"
+          },
+          {
+            "name": "Monobenzone",
+            "chembl_id": "CHEMBL1388",
+            "query": "Monobenzone"
+          },
+          {
+            "name": "Montelukast",
+            "chembl_id": "CHEMBL1200681",
+            "query": "Montelukast"
+          },
+          {
+            "name": "Morphine",
+            "chembl_id": "CHEMBL2103744",
+            "query": "Morphine"
+          },
+          {
+            "name": "Moxifloxacin",
+            "chembl_id": "CHEMBL1200735",
+            "query": "Moxifloxacin"
+          },
+          {
+            "name": "Moxonidine",
+            "chembl_id": "CHEMBL19236",
+            "query": "Moxonidine"
+          },
+          {
+            "name": "Mupirocin",
+            "chembl_id": "CHEMBL3989715",
+            "query": "Mupirocin"
+          },
+          {
+            "name": "Mycophenolate",
+            "chembl_id": "CHEMBL2106643",
+            "query": "Mycophenolate"
+          },
+          {
+            "name": "Nabilone",
+            "chembl_id": "CHEMBL2218896",
+            "query": "Nabilone"
+          },
+          {
+            "name": "Nadolol",
+            "chembl_id": "CHEMBL521606",
+            "query": "Nadolol"
+          },
+          {
+            "name": "Nafarelin",
+            "chembl_id": "CHEMBL1200671",
+            "query": "Nafarelin"
+          },
+          {
+            "name": "Naftifine",
+            "chembl_id": "CHEMBL1200493",
+            "query": "Naftifine"
+          },
+          {
+            "name": "Nalbuphine",
+            "chembl_id": "CHEMBL1201132",
+            "query": "Nalbuphine"
+          },
+          {
+            "name": "Naloxone",
+            "chembl_id": "CHEMBL1718",
+            "query": "Naloxone"
+          },
+          {
+            "name": "Naltrexone",
+            "chembl_id": "CHEMBL1201149",
+            "query": "Naltrexone"
+          },
+          {
+            "name": "Naphazoline",
+            "chembl_id": "CHEMBL1706",
+            "query": "Naphazoline"
+          },
+          {
+            "name": "Naproxen",
+            "chembl_id": "CHEMBL1200806",
+            "query": "Naproxen"
+          },
+          {
+            "name": "Naratriptan",
+            "chembl_id": "CHEMBL1200601",
+            "query": "Naratriptan"
+          },
+          {
+            "name": "Nebivolol",
+            "chembl_id": "CHEMBL1201731",
+            "query": "Nebivolol"
+          },
+          {
+            "name": "Nefazodone",
+            "chembl_id": "CHEMBL1200492",
+            "query": "Nefazodone"
+          },
+          {
+            "name": "Nelfinavir",
+            "chembl_id": "CHEMBL1205",
+            "query": "Nelfinavir"
+          },
+          {
+            "name": "Nepafenac",
+            "chembl_id": "CHEMBL1021",
+            "query": "Nepafenac"
+          },
+          {
+            "name": "Nevirapine",
+            "chembl_id": "CHEMBL57",
+            "query": "Nevirapine"
+          },
+          {
+            "name": "Nicardipine",
+            "chembl_id": "CHEMBL1200326",
+            "query": "Nicardipine"
+          },
+          {
+            "name": "Nicotine",
+            "chembl_id": "CHEMBL3",
+            "query": "Nicotine"
+          },
+          {
+            "name": "Nifedipine",
+            "chembl_id": "CHEMBL193",
+            "query": "Nifedipine"
+          },
+          {
+            "name": "Nilotinib",
+            "chembl_id": "CHEMBL1201740",
+            "query": "Nilotinib"
+          },
+          {
+            "name": "Nilutamide",
+            "chembl_id": "CHEMBL1274",
+            "query": "Nilutamide"
+          },
+          {
+            "name": "Nimodipine",
+            "chembl_id": "CHEMBL1428",
+            "query": "Nimodipine"
+          },
+          {
+            "name": "Nisoldipine",
+            "chembl_id": "CHEMBL1726",
+            "query": "Nisoldipine"
+          },
+          {
+            "name": "Nitazoxanide",
+            "chembl_id": "CHEMBL1401",
+            "query": "Nitazoxanide"
+          },
+          {
+            "name": "Nitroglycerin",
+            "chembl_id": "CHEMBL730",
+            "query": "Nitroglycerin"
+          },
+          {
+            "name": "Nizatidine",
+            "chembl_id": "CHEMBL3183075",
+            "query": "Nizatidine"
+          },
+          {
+            "name": "Norfloxacin",
+            "chembl_id": "CHEMBL9",
+            "query": "Norfloxacin"
+          },
+          {
+            "name": "Nortriptyline",
+            "chembl_id": "CHEMBL1201156",
+            "query": "Nortriptyline"
+          },
+          {
+            "name": "Octreotide",
+            "chembl_id": "CHEMBL1200480",
+            "query": "Octreotide"
+          },
+          {
+            "name": "Ofloxacin",
+            "chembl_id": "CHEMBL4",
+            "query": "Ofloxacin"
+          },
+          {
+            "name": "Olodaterol",
+            "chembl_id": "CHEMBL2105743",
+            "query": "Olodaterol"
+          },
+          {
+            "name": "Olsalazine",
+            "chembl_id": "CHEMBL1201013",
+            "query": "Olsalazine"
+          },
+          {
+            "name": "Omeprazole",
+            "chembl_id": "CHEMBL1503",
+            "query": "Omeprazole"
+          },
+          {
+            "name": "Ondansetron",
+            "chembl_id": "CHEMBL3186492",
+            "query": "Ondansetron"
+          },
+          {
+            "name": "Orlistat",
+            "chembl_id": "CHEMBL175247",
+            "query": "Orlistat"
+          },
+          {
+            "name": "Orphenadrine",
+            "chembl_id": "CHEMBL1200395",
+            "query": "Orphenadrine"
+          },
+          {
+            "name": "Oseltamivir",
+            "chembl_id": "CHEMBL1200340",
+            "query": "Oseltamivir"
+          },
+          {
+            "name": "Ospemifene",
+            "chembl_id": "CHEMBL2105395",
+            "query": "Ospemifene"
+          },
+          {
+            "name": "Oxacillin",
+            "chembl_id": "CHEMBL3989567",
+            "query": "Oxacillin"
+          },
+          {
+            "name": "Oxandrolone",
+            "chembl_id": "CHEMBL1200436",
+            "query": "Oxandrolone"
+          },
+          {
+            "name": "Oxazepam",
+            "chembl_id": "CHEMBL568",
+            "query": "Oxazepam"
+          },
+          {
+            "name": "Oxiconazole",
+            "chembl_id": "CHEMBL1200836",
+            "query": "Oxiconazole"
+          },
+          {
+            "name": "Oxprenolol",
+            "chembl_id": "CHEMBL1200745",
+            "query": "Oxprenolol"
+          },
+          {
+            "name": "Oxybutynin",
+            "chembl_id": "CHEMBL1133",
+            "query": "Oxybutynin"
+          },
+          {
+            "name": "Oxycodone",
+            "chembl_id": "CHEMBL1200890",
+            "query": "Oxycodone"
+          },
+          {
+            "name": "Oxymetholone",
+            "chembl_id": "CHEMBL1200585",
+            "query": "Oxymetholone"
+          },
+          {
+            "name": "Oxymorphone",
+            "chembl_id": "CHEMBL1200794",
+            "query": "Oxymorphone"
+          },
+          {
+            "name": "Oxytetracycline",
+            "chembl_id": "CHEMBL1517",
+            "query": "Oxytetracycline"
+          },
+          {
+            "name": "Oxytocin",
+            "chembl_id": "CHEMBL395429",
+            "query": "Oxytocin"
+          },
+          {
+            "name": "Paclitaxel",
+            "chembl_id": "CHEMBL428647",
+            "query": "Paclitaxel"
+          },
+          {
+            "name": "Paliperidone",
+            "chembl_id": "CHEMBL2107360",
+            "query": "Paliperidone"
+          },
+          {
+            "name": "Pancuronium",
+            "chembl_id": "CHEMBL1200757",
+            "query": "Pancuronium"
+          },
+          {
+            "name": "Paricalcitol",
+            "chembl_id": "CHEMBL1200622",
+            "query": "Paricalcitol"
+          },
+          {
+            "name": "Paromomycin",
+            "chembl_id": "CHEMBL2206196",
+            "query": "Paromomycin"
+          },
+          {
+            "name": "Paroxetine",
+            "chembl_id": "CHEMBL1200609",
+            "query": "Paroxetine"
+          },
+          {
+            "name": "Pazopanib",
+            "chembl_id": "CHEMBL1201733",
+            "query": "Pazopanib"
+          },
+          {
+            "name": "Pemetrexed",
+            "chembl_id": "CHEMBL225072",
+            "query": "Pemetrexed"
+          },
+          {
+            "name": "Penciclovir",
+            "chembl_id": "CHEMBL1540",
+            "query": "Penciclovir"
+          },
+          {
+            "name": "Pentobarbital",
+            "chembl_id": "CHEMBL448",
+            "query": "Pentobarbital"
+          },
+          {
+            "name": "Pentostatin",
+            "chembl_id": "CHEMBL1580",
+            "query": "Pentostatin"
+          },
+          {
+            "name": "Pentoxifylline",
+            "chembl_id": "CHEMBL628",
+            "query": "Pentoxifylline"
+          },
+          {
+            "name": "Pergolide",
+            "chembl_id": "CHEMBL1275",
+            "query": "Pergolide"
+          },
+          {
+            "name": "Perhexiline",
+            "chembl_id": "CHEMBL1334033",
+            "query": "Perhexiline"
+          },
+          {
+            "name": "Permethrin",
+            "chembl_id": "CHEMBL1525",
+            "query": "Permethrin"
+          },
+          {
+            "name": "Phenoxybenzamine",
+            "chembl_id": "CHEMBL1200787",
+            "query": "Phenoxybenzamine"
+          },
+          {
+            "name": "Phentermine",
+            "chembl_id": "CHEMBL1200912",
+            "query": "Phentermine"
+          },
+          {
+            "name": "Phentolamine",
+            "chembl_id": "CHEMBL1200873",
+            "query": "Phentolamine"
+          },
+          {
+            "name": "Phenylephrine",
+            "chembl_id": "CHEMBL1200339",
+            "query": "Phenylephrine"
+          },
+          {
+            "name": "Phenylpropanolamine",
+            "chembl_id": "CHEMBL1200695",
+            "query": "Phenylpropanolamine"
+          },
+          {
+            "name": "Physostigmine",
+            "chembl_id": "CHEMBL338975",
+            "query": "Physostigmine"
+          },
+          {
+            "name": "Pilocarpine",
+            "chembl_id": "CHEMBL1200330",
+            "query": "Pilocarpine"
+          },
+          {
+            "name": "Pimecrolimus",
+            "chembl_id": "CHEMBL1200686",
+            "query": "Pimecrolimus"
+          },
+          {
+            "name": "Pindolol",
+            "chembl_id": "CHEMBL500",
+            "query": "Pindolol"
+          },
+          {
+            "name": "Pioglitazone",
+            "chembl_id": "CHEMBL1715",
+            "query": "Pioglitazone"
+          },
+          {
+            "name": "Piperacillin",
+            "chembl_id": "CHEMBL1200820",
+            "query": "Piperacillin"
+          },
+          {
+            "name": "Polythiazide",
+            "chembl_id": "CHEMBL1587",
+            "query": "Polythiazide"
+          },
+          {
+            "name": "Pomalidomide",
+            "chembl_id": "CHEMBL43452",
+            "query": "Pomalidomide"
+          },
+          {
+            "name": "Posaconazole",
+            "chembl_id": "CHEMBL1397",
+            "query": "Posaconazole"
+          },
+          {
+            "name": "Pralatrexate",
+            "chembl_id": "CHEMBL1201746",
+            "query": "Pralatrexate"
+          },
+          {
+            "name": "Praziquantel",
+            "chembl_id": "CHEMBL976",
+            "query": "Praziquantel"
+          },
+          {
+            "name": "Prazosin",
+            "chembl_id": "CHEMBL1558",
+            "query": "Prazosin"
+          },
+          {
+            "name": "Prednicarbate",
+            "chembl_id": "CHEMBL1200386",
+            "query": "Prednicarbate"
+          },
+          {
+            "name": "Prednisolone",
+            "chembl_id": "CHEMBL131",
+            "query": "Prednisolone"
+          },
+          {
+            "name": "Prednisone",
+            "chembl_id": "CHEMBL635",
+            "query": "Prednisone"
+          },
+          {
+            "name": "Pregabalin",
+            "chembl_id": "CHEMBL1059",
+            "query": "Pregabalin"
+          },
+          {
+            "name": "Prilocaine",
+            "chembl_id": "CHEMBL1194",
+            "query": "Prilocaine"
+          },
+          {
+            "name": "Probenecid",
+            "chembl_id": "CHEMBL897",
+            "query": "Probenecid"
+          },
+          {
+            "name": "Procainamide",
+            "chembl_id": "CHEMBL605",
+            "query": "Procainamide"
+          },
+          {
+            "name": "Procaine",
+            "chembl_id": "CHEMBL1200841",
+            "query": "Procaine"
+          },
+          {
+            "name": "Progesterone",
+            "chembl_id": "CHEMBL103",
+            "query": "Progesterone"
+          },
+          {
+            "name": "Proguanil",
+            "chembl_id": "CHEMBL1201059",
+            "query": "Proguanil"
+          },
+          {
+            "name": "Promethazine",
+            "chembl_id": "CHEMBL1200750",
+            "query": "Promethazine"
+          },
+          {
+            "name": "Propafenone",
+            "chembl_id": "CHEMBL1201063",
+            "query": "Propafenone"
+          },
+          {
+            "name": "Propofol",
+            "chembl_id": "CHEMBL526",
+            "query": "Propofol"
+          },
+          {
+            "name": "Propranolol",
+            "chembl_id": "CHEMBL1671",
+            "query": "Propranolol"
+          },
+          {
+            "name": "Propylthiouracil",
+            "chembl_id": "CHEMBL1518",
+            "query": "Propylthiouracil"
+          },
+          {
+            "name": "Protirelin",
+            "chembl_id": "CHEMBL1472",
+            "query": "Protirelin"
+          },
+          {
+            "name": "Protriptyline",
+            "chembl_id": "CHEMBL1200332",
+            "query": "Protriptyline"
+          },
+          {
+            "name": "Prucalopride",
+            "chembl_id": "CHEMBL117287",
+            "query": "Prucalopride"
+          },
+          {
+            "name": "Pyrazinamide",
+            "chembl_id": "CHEMBL614",
+            "query": "Pyrazinamide"
+          },
+          {
+            "name": "Pyrimethamine",
+            "chembl_id": "CHEMBL36",
+            "query": "Pyrimethamine"
+          },
+          {
+            "name": "Quazepam",
+            "chembl_id": "CHEMBL1200472",
+            "query": "Quazepam"
+          },
+          {
+            "name": "Quetiapine",
+            "chembl_id": "CHEMBL3188993",
+            "query": "Quetiapine"
+          },
+          {
+            "name": "Quinapril",
+            "chembl_id": "CHEMBL1201011",
+            "query": "Quinapril"
+          },
+          {
+            "name": "Quinidine",
+            "chembl_id": "CHEMBL1200437",
+            "query": "Quinidine"
+          },
+          {
+            "name": "Rabeprazole",
+            "chembl_id": "CHEMBL1200930",
+            "query": "Rabeprazole"
+          },
+          {
+            "name": "Raloxifene",
+            "chembl_id": "CHEMBL1116",
+            "query": "Raloxifene"
+          },
+          {
+            "name": "Raltitrexed",
+            "chembl_id": "CHEMBL225071",
+            "query": "Raltitrexed"
+          },
+          {
+            "name": "Ramelteon",
+            "chembl_id": "CHEMBL1218",
+            "query": "Ramelteon"
+          },
+          {
+            "name": "Ranitidine",
+            "chembl_id": "CHEMBL1790041",
+            "query": "Ranitidine"
+          },
+          {
+            "name": "Ranolazine",
+            "chembl_id": "CHEMBL1404",
+            "query": "Ranolazine"
+          },
+          {
+            "name": "Rasagiline",
+            "chembl_id": "CHEMBL1201142",
+            "query": "Rasagiline"
+          },
+          {
+            "name": "Regorafenib",
+            "chembl_id": "CHEMBL1946170",
+            "query": "Regorafenib"
+          },
+          {
+            "name": "Rescinnamine",
+            "chembl_id": "CHEMBL1668",
+            "query": "Rescinnamine"
+          },
+          {
+            "name": "Reserpine",
+            "chembl_id": "CHEMBL772",
+            "query": "Reserpine"
+          },
+          {
+            "name": "Retapamulin",
+            "chembl_id": "CHEMBL1658",
+            "query": "Retapamulin"
+          },
+          {
+            "name": "Ribavirin",
+            "chembl_id": "CHEMBL1643",
+            "query": "Ribavirin"
+          },
+          {
+            "name": "Rifabutin",
+            "chembl_id": "CHEMBL444633",
+            "query": "Rifabutin"
+          },
+          {
+            "name": "Rifapentine",
+            "chembl_id": "CHEMBL1660",
+            "query": "Rifapentine"
+          },
+          {
+            "name": "Rifaximin",
+            "chembl_id": "CHEMBL1617",
+            "query": "Rifaximin"
+          },
+          {
+            "name": "Rilpivirine",
+            "chembl_id": "CHEMBL1628504",
+            "query": "Rilpivirine"
+          },
+          {
+            "name": "Riluzole",
+            "chembl_id": "CHEMBL744",
+            "query": "Riluzole"
+          },
+          {
+            "name": "Rimantadine",
+            "chembl_id": "CHEMBL535396",
+            "query": "Rimantadine"
+          },
+          {
+            "name": "Rimexolone",
+            "chembl_id": "CHEMBL1200617",
+            "query": "Rimexolone"
+          },
+          {
+            "name": "Rimonabant",
+            "chembl_id": "CHEMBL111",
+            "query": "Rimonabant"
+          },
+          {
+            "name": "Riociguat",
+            "chembl_id": "CHEMBL2107834",
+            "query": "Riociguat"
+          },
+          {
+            "name": "Risedronate",
+            "chembl_id": "CHEMBL1654",
+            "query": "Risedronate"
+          },
+          {
+            "name": "Ritonavir",
+            "chembl_id": "CHEMBL163",
+            "query": "Ritonavir"
+          },
+          {
+            "name": "Rivaroxaban",
+            "chembl_id": "CHEMBL198362",
+            "query": "Rivaroxaban"
+          },
+          {
+            "name": "Rivastigmine",
+            "chembl_id": "CHEMBL1201092",
+            "query": "Rivastigmine"
+          },
+          {
+            "name": "Rizatriptan",
+            "chembl_id": "CHEMBL1201032",
+            "query": "Rizatriptan"
+          },
+          {
+            "name": "Rocuronium",
+            "chembl_id": "CHEMBL1200648",
+            "query": "Rocuronium"
+          },
+          {
+            "name": "Roflumilast",
+            "chembl_id": "CHEMBL193240",
+            "query": "Roflumilast"
+          },
+          {
+            "name": "Romidepsin",
+            "chembl_id": "CHEMBL343448",
+            "query": "Romidepsin"
+          },
+          {
+            "name": "Ropinirole",
+            "chembl_id": "CHEMBL1200411",
+            "query": "Ropinirole"
+          },
+          {
+            "name": "Rotigotine",
+            "chembl_id": "CHEMBL1303",
+            "query": "Rotigotine"
+          },
+          {
+            "name": "Saquinavir",
+            "chembl_id": "CHEMBL114",
+            "query": "Saquinavir"
+          },
+          {
+            "name": "Saxagliptin",
+            "chembl_id": "CHEMBL1201743",
+            "query": "Saxagliptin"
+          },
+          {
+            "name": "Scopolamine",
+            "chembl_id": "CHEMBL569713",
+            "query": "Scopolamine"
+          },
+          {
+            "name": "Secobarbital",
+            "chembl_id": "CHEMBL1200903",
+            "query": "Secobarbital"
+          },
+          {
+            "name": "Sertaconazole",
+            "chembl_id": "CHEMBL1200725",
+            "query": "Sertaconazole"
+          },
+          {
+            "name": "Sertraline",
+            "chembl_id": "CHEMBL1709",
+            "query": "Sertraline"
+          },
+          {
+            "name": "Sevoflurane",
+            "chembl_id": "CHEMBL1200694",
+            "query": "Sevoflurane"
+          },
+          {
+            "name": "Sildenafil",
+            "chembl_id": "CHEMBL1737",
+            "query": "Sildenafil"
+          },
+          {
+            "name": "Silodosin",
+            "chembl_id": "CHEMBL24778",
+            "query": "Silodosin"
+          },
+          {
+            "name": "Sitagliptin",
+            "chembl_id": "CHEMBL1201174",
+            "query": "Sitagliptin"
+          },
+          {
+            "name": "Sofosbuvir",
+            "chembl_id": "CHEMBL1259059",
+            "query": "Sofosbuvir"
+          },
+          {
+            "name": "Solifenacin",
+            "chembl_id": "CHEMBL1200803",
+            "query": "Solifenacin"
+          },
+          {
+            "name": "Sorafenib",
+            "chembl_id": "CHEMBL1200485",
+            "query": "Sorafenib"
+          },
+          {
+            "name": "Sotalol",
+            "chembl_id": "CHEMBL1700",
+            "query": "Sotalol"
+          },
+          {
+            "name": "Sparfloxacin",
+            "chembl_id": "CHEMBL850",
+            "query": "Sparfloxacin"
+          },
+          {
+            "name": "Spinosad",
+            "chembl_id": "CHEMBL4297065",
+            "query": "Spinosad"
+          },
+          {
+            "name": "Spironolactone",
+            "chembl_id": "CHEMBL1393",
+            "query": "Spironolactone"
+          },
+          {
+            "name": "Stavudine",
+            "chembl_id": "CHEMBL991",
+            "query": "Stavudine"
+          },
+          {
+            "name": "Streptomycin",
+            "chembl_id": "CHEMBL3184791",
+            "query": "Streptomycin"
+          },
+          {
+            "name": "Sufentanil",
+            "chembl_id": "CHEMBL1201163",
+            "query": "Sufentanil"
+          },
+          {
+            "name": "Sulconazole",
+            "chembl_id": "CHEMBL1200348",
+            "query": "Sulconazole"
+          },
+          {
+            "name": "Sulfacetamide",
+            "chembl_id": "CHEMBL1723241",
+            "query": "Sulfacetamide"
+          },
+          {
+            "name": "Sulfadiazine",
+            "chembl_id": "CHEMBL1200351",
+            "query": "Sulfadiazine"
+          },
+          {
+            "name": "Sulfamethoxazole",
+            "chembl_id": "CHEMBL443",
+            "query": "Sulfamethoxazole"
+          },
+          {
+            "name": "Sulfasalazine",
+            "chembl_id": "CHEMBL421",
+            "query": "Sulfasalazine"
+          },
+          {
+            "name": "Sumatriptan",
+            "chembl_id": "CHEMBL1201150",
+            "query": "Sumatriptan"
+          },
+          {
+            "name": "Suvorexant",
+            "chembl_id": "CHEMBL1083659",
+            "query": "Suvorexant"
+          },
+          {
+            "name": "Tadalafil",
+            "chembl_id": "CHEMBL779",
+            "query": "Tadalafil"
+          },
+          {
+            "name": "Tafamidis",
+            "chembl_id": "CHEMBL2103837",
+            "query": "Tafamidis"
+          },
+          {
+            "name": "Tafluprost",
+            "chembl_id": "CHEMBL1963683",
+            "query": "Tafluprost"
+          },
+          {
+            "name": "Tamoxifen",
+            "chembl_id": "CHEMBL786",
+            "query": "Tamoxifen"
+          },
+          {
+            "name": "Tamsulosin",
+            "chembl_id": "CHEMBL1200914",
+            "query": "Tamsulosin"
+          },
+          {
+            "name": "Tasimelteon",
+            "chembl_id": "CHEMBL2103822",
+            "query": "Tasimelteon"
+          },
+          {
+            "name": "Tazarotene",
+            "chembl_id": "CHEMBL1657",
+            "query": "Tazarotene"
+          },
+          {
+            "name": "Teduglutide",
+            "chembl_id": "CHEMBL2104987",
+            "query": "Teduglutide"
+          },
+          {
+            "name": "Tegaserod",
+            "chembl_id": "CHEMBL1516474",
+            "query": "Tegaserod"
+          },
+          {
+            "name": "Telithromycin",
+            "chembl_id": "CHEMBL1136",
+            "query": "Telithromycin"
+          },
+          {
+            "name": "Temazepam",
+            "chembl_id": "CHEMBL967",
+            "query": "Temazepam"
+          },
+          {
+            "name": "Temsirolimus",
+            "chembl_id": "CHEMBL1201182",
+            "query": "Temsirolimus"
+          },
+          {
+            "name": "Teniposide",
+            "chembl_id": "CHEMBL452231",
+            "query": "Teniposide"
+          },
+          {
+            "name": "Terazosin",
+            "chembl_id": "CHEMBL3989562",
+            "query": "Terazosin"
+          },
+          {
+            "name": "Terbinafine",
+            "chembl_id": "CHEMBL1200832",
+            "query": "Terbinafine"
+          },
+          {
+            "name": "Terbutaline",
+            "chembl_id": "CHEMBL1315867",
+            "query": "Terbutaline"
+          },
+          {
+            "name": "Terconazole",
+            "chembl_id": "CHEMBL1714574",
+            "query": "Terconazole"
+          },
+          {
+            "name": "Terlipressin",
+            "chembl_id": "CHEMBL2135460",
+            "query": "Terlipressin"
+          },
+          {
+            "name": "Testolactone",
+            "chembl_id": "CHEMBL1571",
+            "query": "Testolactone"
+          },
+          {
+            "name": "Testosterone",
+            "chembl_id": "CHEMBL386630",
+            "query": "Testosterone"
+          },
+          {
+            "name": "Tetrabenazine",
+            "chembl_id": "CHEMBL117785",
+            "query": "Tetrabenazine"
+          },
+          {
+            "name": "Tetracaine",
+            "chembl_id": "CHEMBL1255654",
+            "query": "Tetracaine"
+          },
+          {
+            "name": "Tetrahydrozoline",
+            "chembl_id": "CHEMBL1200413",
+            "query": "Tetrahydrozoline"
+          },
+          {
+            "name": "Thalidomide",
+            "chembl_id": "CHEMBL468",
+            "query": "Thalidomide"
+          },
+          {
+            "name": "Thiabendazole",
+            "chembl_id": "CHEMBL625",
+            "query": "Thiabendazole"
+          },
+          {
+            "name": "Thioridazine",
+            "chembl_id": "CHEMBL1200916",
+            "query": "Thioridazine"
+          },
+          {
+            "name": "Ticagrelor",
+            "chembl_id": "CHEMBL398435",
+            "query": "Ticagrelor"
+          },
+          {
+            "name": "Ticlopidine",
+            "chembl_id": "CHEMBL1717",
+            "query": "Ticlopidine"
+          },
+          {
+            "name": "Tigecycline",
+            "chembl_id": "CHEMBL376140",
+            "query": "Tigecycline"
+          },
+          {
+            "name": "Timolol",
+            "chembl_id": "CHEMBL1200870",
+            "query": "Timolol"
+          },
+          {
+            "name": "Tipranavir",
+            "chembl_id": "CHEMBL222559",
+            "query": "Tipranavir"
+          },
+          {
+            "name": "Tirofiban",
+            "chembl_id": "CHEMBL3189072",
+            "query": "Tirofiban"
+          },
+          {
+            "name": "Tobramycin",
+            "chembl_id": "CHEMBL1747",
+            "query": "Tobramycin"
+          },
+          {
+            "name": "Tofacitinib",
+            "chembl_id": "CHEMBL2103743",
+            "query": "Tofacitinib"
+          },
+          {
+            "name": "Tolbutamide",
+            "chembl_id": "CHEMBL1200874",
+            "query": "Tolbutamide"
+          },
+          {
+            "name": "Tolcapone",
+            "chembl_id": "CHEMBL1324",
+            "query": "Tolcapone"
+          },
+          {
+            "name": "Tolvaptan",
+            "chembl_id": "CHEMBL344159",
+            "query": "Tolvaptan"
+          },
+          {
+            "name": "Topotecan",
+            "chembl_id": "CHEMBL1607",
+            "query": "Topotecan"
+          },
+          {
+            "name": "Toremifene",
+            "chembl_id": "CHEMBL1200675",
+            "query": "Toremifene"
+          },
+          {
+            "name": "Trametinib",
+            "chembl_id": "CHEMBL2103875",
+            "query": "Trametinib"
+          },
+          {
+            "name": "Tranylcypromine",
+            "chembl_id": "CHEMBL3989698",
+            "query": "Tranylcypromine"
+          },
+          {
+            "name": "Travoprost",
+            "chembl_id": "CHEMBL1200799",
+            "query": "Travoprost"
+          },
+          {
+            "name": "Trazodone",
+            "chembl_id": "CHEMBL1200798",
+            "query": "Trazodone"
+          },
+          {
+            "name": "Treprostinil",
+            "chembl_id": "CHEMBL1237119",
+            "query": "Treprostinil"
+          },
+          {
+            "name": "Triamcinolone",
+            "chembl_id": "CHEMBL1451",
+            "query": "Triamcinolone"
+          },
+          {
+            "name": "Triamterene",
+            "chembl_id": "CHEMBL585",
+            "query": "Triamterene"
+          },
+          {
+            "name": "Triazolam",
+            "chembl_id": "CHEMBL646",
+            "query": "Triazolam"
+          },
+          {
+            "name": "Triclosan",
+            "chembl_id": "CHEMBL849",
+            "query": "Triclosan"
+          },
+          {
+            "name": "Trifluoperazine",
+            "chembl_id": "CHEMBL1257040",
+            "query": "Trifluoperazine"
+          },
+          {
+            "name": "Trihexyphenidyl",
+            "chembl_id": "CHEMBL1092",
+            "query": "Trihexyphenidyl"
+          },
+          {
+            "name": "Trimethoprim",
+            "chembl_id": "CHEMBL1201080",
+            "query": "Trimethoprim"
+          },
+          {
+            "name": "Trimipramine",
+            "chembl_id": "CHEMBL1200948",
+            "query": "Trimipramine"
+          },
+          {
+            "name": "Triptorelin",
+            "chembl_id": "CHEMBL1200554",
+            "query": "Triptorelin"
+          },
+          {
+            "name": "Tropicamide",
+            "chembl_id": "CHEMBL1200604",
+            "query": "Tropicamide"
+          },
+          {
+            "name": "Tropisetron",
+            "chembl_id": "CHEMBL56564",
+            "query": "Tropisetron"
+          },
+          {
+            "name": "Trovafloxacin",
+            "chembl_id": "CHEMBL1200779",
+            "query": "Trovafloxacin"
+          },
+          {
+            "name": "Ulipristal",
+            "chembl_id": "CHEMBL260538",
+            "query": "Ulipristal"
+          },
+          {
+            "name": "Valganciclovir",
+            "chembl_id": "CHEMBL1200454",
+            "query": "Valganciclovir"
+          },
+          {
+            "name": "Valrubicin",
+            "chembl_id": "CHEMBL1096885",
+            "query": "Valrubicin"
+          },
+          {
+            "name": "Vandetanib",
+            "chembl_id": "CHEMBL24828",
+            "query": "Vandetanib"
+          },
+          {
+            "name": "Vardenafil",
+            "chembl_id": "CHEMBL1339",
+            "query": "Vardenafil"
+          },
+          {
+            "name": "Varenicline",
+            "chembl_id": "CHEMBL1076903",
+            "query": "Varenicline"
+          },
+          {
+            "name": "Vasopressin",
+            "chembl_id": "CHEMBL373742",
+            "query": "Vasopressin"
+          },
+          {
+            "name": "Vecuronium",
+            "chembl_id": "CHEMBL1200629",
+            "query": "Vecuronium"
+          },
+          {
+            "name": "Vemurafenib",
+            "chembl_id": "CHEMBL1229517",
+            "query": "Vemurafenib"
+          },
+          {
+            "name": "Venlafaxine",
+            "chembl_id": "CHEMBL1201066",
+            "query": "Venlafaxine"
+          },
+          {
+            "name": "Verapamil",
+            "chembl_id": "CHEMBL1280",
+            "query": "Verapamil"
+          },
+          {
+            "name": "Vernakalant",
+            "chembl_id": "CHEMBL2107383",
+            "query": "Vernakalant"
+          },
+          {
+            "name": "Vilazodone",
+            "chembl_id": "CHEMBL1615374",
+            "query": "Vilazodone"
+          },
+          {
+            "name": "Vincristine",
+            "chembl_id": "CHEMBL501867",
+            "query": "Vincristine"
+          },
+          {
+            "name": "Vinorelbine",
+            "chembl_id": "CHEMBL538943",
+            "query": "Vinorelbine"
+          },
+          {
+            "name": "Vismodegib",
+            "chembl_id": "CHEMBL473417",
+            "query": "Vismodegib"
+          },
+          {
+            "name": "Vorapaxar",
+            "chembl_id": "CHEMBL2107386",
+            "query": "Vorapaxar"
+          },
+          {
+            "name": "Voriconazole",
+            "chembl_id": "CHEMBL638",
+            "query": "Voriconazole"
+          },
+          {
+            "name": "Vorinostat",
+            "chembl_id": "CHEMBL98",
+            "query": "Vorinostat"
+          },
+          {
+            "name": "Warfarin",
+            "chembl_id": "CHEMBL1200772",
+            "query": "Warfarin"
+          },
+          {
+            "name": "Zafirlukast",
+            "chembl_id": "CHEMBL603",
+            "query": "Zafirlukast"
+          },
+          {
+            "name": "Zalcitabine",
+            "chembl_id": "CHEMBL853",
+            "query": "Zalcitabine"
+          },
+          {
+            "name": "Zaleplon",
+            "chembl_id": "CHEMBL1521",
+            "query": "Zaleplon"
+          },
+          {
+            "name": "Zanamivir",
+            "chembl_id": "CHEMBL222813",
+            "query": "Zanamivir"
+          },
+          {
+            "name": "Ziconotide",
+            "chembl_id": "CHEMBL4594214",
+            "query": "Ziconotide"
+          },
+          {
+            "name": "Zidovudine",
+            "chembl_id": "CHEMBL129",
+            "query": "Zidovudine"
+          },
+          {
+            "name": "Zileuton",
+            "chembl_id": "CHEMBL93",
+            "query": "Zileuton"
+          },
+          {
+            "name": "Ziprasidone",
+            "chembl_id": "CHEMBL1375743",
+            "query": "Ziprasidone"
+          },
+          {
+            "name": "Zolmitriptan",
+            "chembl_id": "CHEMBL1185",
+            "query": "Zolmitriptan"
+          },
+          {
+            "name": "Zolpidem",
+            "chembl_id": "CHEMBL3989820",
+            "query": "Zolpidem"
+          },
+          {
+            "name": "Zopiclone",
+            "chembl_id": "CHEMBL135400",
+            "query": "Zopiclone"
+          }
+        ]
+      }
+    ]
+  },
+  "target": {
+    "quick": [
+      {
+        "id": "P35354",
+        "gene": "PTGS2",
+        "name": "Prostaglandin G/H synthase 2",
+        "label": "P35354 (PTGS2)",
+        "query": "P35354"
+      },
+      {
+        "id": "P04150",
+        "gene": "NR3C1",
+        "name": "Glucocorticoid receptor",
+        "label": "P04150 (NR3C1)",
+        "query": "P04150"
+      },
+      {
+        "id": "P14416",
+        "gene": "DRD2",
+        "name": "Dopamine receptor D2",
+        "label": "P14416 (DRD2)",
+        "query": "P14416"
+      },
+      {
+        "id": "P35367",
+        "gene": "HRH1",
+        "name": "Histamine H1 receptor",
+        "label": "P35367 (HRH1)",
+        "query": "P35367"
+      }
+    ],
+    "categories": [
+      {
+        "name": "Receptors",
+        "items": [
+          {
+            "id": "P35348",
+            "gene": "ADRA1A",
+            "name": "Alpha-1A adrenergic receptor",
+            "label": "ADRA1A · Alpha-1A adrenergic receptor",
+            "query": "P35348"
+          },
+          {
+            "id": "P35368",
+            "gene": "ADRA1B",
+            "name": "Alpha-1B adrenergic receptor",
+            "label": "ADRA1B · Alpha-1B adrenergic receptor",
+            "query": "P35368"
+          },
+          {
+            "id": "P25100",
+            "gene": "ADRA1D",
+            "name": "Alpha-1D adrenergic receptor",
+            "label": "ADRA1D · Alpha-1D adrenergic receptor",
+            "query": "P25100"
+          },
+          {
+            "id": "P08913",
+            "gene": "ADRA2A",
+            "name": "Alpha-2A adrenergic receptor",
+            "label": "ADRA2A · Alpha-2A adrenergic receptor",
+            "query": "P08913"
+          },
+          {
+            "id": "P18089",
+            "gene": "ADRA2B",
+            "name": "Alpha-2B adrenergic receptor",
+            "label": "ADRA2B · Alpha-2B adrenergic receptor",
+            "query": "P18089"
+          },
+          {
+            "id": "P18825",
+            "gene": "ADRA2C",
+            "name": "Alpha-2C adrenergic receptor",
+            "label": "ADRA2C · Alpha-2C adrenergic receptor",
+            "query": "P18825"
+          },
+          {
+            "id": "P08588",
+            "gene": "ADRB1",
+            "name": "Beta-1 adrenergic receptor",
+            "label": "ADRB1 · Beta-1 adrenergic receptor",
+            "query": "P08588"
+          },
+          {
+            "id": "P07550",
+            "gene": "ADRB2",
+            "name": "Beta-2 adrenergic receptor",
+            "label": "ADRB2 · Beta-2 adrenergic receptor",
+            "query": "P07550"
+          },
+          {
+            "id": "P11229",
+            "gene": "CHRM1",
+            "name": "Muscarinic acetylcholine receptor M1",
+            "label": "CHRM1 · Muscarinic acetylcholine receptor M1",
+            "query": "P11229"
+          },
+          {
+            "id": "P20309",
+            "gene": "CHRM3",
+            "name": "Muscarinic acetylcholine receptor M3",
+            "label": "CHRM3 · Muscarinic acetylcholine receptor M3",
+            "query": "P20309"
+          },
+          {
+            "id": "P14416",
+            "gene": "DRD2",
+            "name": "Dopamine receptor D2",
+            "label": "DRD2 · Dopamine receptor D2",
+            "query": "P14416"
+          },
+          {
+            "id": "P35462",
+            "gene": "DRD3",
+            "name": "Dopamine receptor D3",
+            "label": "DRD3 · Dopamine receptor D3",
+            "query": "P35462"
+          },
+          {
+            "id": "P35367",
+            "gene": "HRH1",
+            "name": "Histamine H1 receptor",
+            "label": "HRH1 · Histamine H1 receptor",
+            "query": "P35367"
+          },
+          {
+            "id": "P28223",
+            "gene": "HTR2A",
+            "name": "5-hydroxytryptamine receptor 2A",
+            "label": "HTR2A · 5-hydroxytryptamine receptor 2A",
+            "query": "P28223"
+          },
+          {
+            "id": "P28335",
+            "gene": "HTR2C",
+            "name": "5-hydroxytryptamine receptor 2C",
+            "label": "HTR2C · 5-hydroxytryptamine receptor 2C",
+            "query": "P28335"
+          },
+          {
+            "id": "P35372",
+            "gene": "OPRM1",
+            "name": "Mu-type opioid receptor",
+            "label": "OPRM1 · Mu-type opioid receptor",
+            "query": "P35372"
+          }
+        ]
+      },
+      {
+        "name": "Ion Channels",
+        "items": [
+          {
+            "id": "P14867",
+            "gene": "GABRA1",
+            "name": "Gamma-aminobutyric acid receptor subunit alpha-1",
+            "label": "GABRA1 · Gamma-aminobutyric acid receptor subunit alpha-1",
+            "query": "P14867"
+          },
+          {
+            "id": "P47869",
+            "gene": "GABRA2",
+            "name": "Gamma-aminobutyric acid receptor subunit alpha-2",
+            "label": "GABRA2 · Gamma-aminobutyric acid receptor subunit alpha-2",
+            "query": "P47869"
+          },
+          {
+            "id": "P34903",
+            "gene": "GABRA3",
+            "name": "Gamma-aminobutyric acid receptor subunit alpha-3",
+            "label": "GABRA3 · Gamma-aminobutyric acid receptor subunit alpha-3",
+            "query": "P34903"
+          },
+          {
+            "id": "P48169",
+            "gene": "GABRA4",
+            "name": "Gamma-aminobutyric acid receptor subunit alpha-4",
+            "label": "GABRA4 · Gamma-aminobutyric acid receptor subunit alpha-4",
+            "query": "P48169"
+          },
+          {
+            "id": "P31644",
+            "gene": "GABRA5",
+            "name": "Gamma-aminobutyric acid receptor subunit alpha-5",
+            "label": "GABRA5 · Gamma-aminobutyric acid receptor subunit alpha-5",
+            "query": "P31644"
+          },
+          {
+            "id": "Q16445",
+            "gene": "GABRA6",
+            "name": "Gamma-aminobutyric acid receptor subunit alpha-6",
+            "label": "GABRA6 · Gamma-aminobutyric acid receptor subunit alpha-6",
+            "query": "Q16445"
+          },
+          {
+            "id": "P18505",
+            "gene": "GABRB1",
+            "name": "Gamma-aminobutyric acid receptor subunit beta-1",
+            "label": "GABRB1 · Gamma-aminobutyric acid receptor subunit beta-1",
+            "query": "P18505"
+          },
+          {
+            "id": "P47870",
+            "gene": "GABRB2",
+            "name": "Gamma-aminobutyric acid receptor subunit beta-2",
+            "label": "GABRB2 · Gamma-aminobutyric acid receptor subunit beta-2",
+            "query": "P47870"
+          },
+          {
+            "id": "P28472",
+            "gene": "GABRB3",
+            "name": "Gamma-aminobutyric acid receptor subunit beta-3",
+            "label": "GABRB3 · Gamma-aminobutyric acid receptor subunit beta-3",
+            "query": "P28472"
+          },
+          {
+            "id": "O14764",
+            "gene": "GABRD",
+            "name": "Gamma-aminobutyric acid receptor subunit delta",
+            "label": "GABRD · Gamma-aminobutyric acid receptor subunit delta",
+            "query": "O14764"
+          },
+          {
+            "id": "P78334",
+            "gene": "GABRE",
+            "name": "Gamma-aminobutyric acid receptor subunit epsilon",
+            "label": "GABRE · Gamma-aminobutyric acid receptor subunit epsilon",
+            "query": "P78334"
+          },
+          {
+            "id": "Q8N1C3",
+            "gene": "GABRG1",
+            "name": "Gamma-aminobutyric acid receptor subunit gamma-1",
+            "label": "GABRG1 · Gamma-aminobutyric acid receptor subunit gamma-1",
+            "query": "Q8N1C3"
+          },
+          {
+            "id": "P18507",
+            "gene": "GABRG2",
+            "name": "Gamma-aminobutyric acid receptor subunit gamma-2",
+            "label": "GABRG2 · Gamma-aminobutyric acid receptor subunit gamma-2",
+            "query": "P18507"
+          },
+          {
+            "id": "Q99928",
+            "gene": "GABRG3",
+            "name": "Gamma-aminobutyric acid receptor subunit gamma-3",
+            "label": "GABRG3 · Gamma-aminobutyric acid receptor subunit gamma-3",
+            "query": "Q99928"
+          },
+          {
+            "id": "O00591",
+            "gene": "GABRP",
+            "name": "Gamma-aminobutyric acid receptor subunit pi",
+            "label": "GABRP · Gamma-aminobutyric acid receptor subunit pi",
+            "query": "O00591"
+          },
+          {
+            "id": "Q9UN88",
+            "gene": "GABRQ",
+            "name": "Gamma-aminobutyric acid receptor subunit theta",
+            "label": "GABRQ · Gamma-aminobutyric acid receptor subunit theta",
+            "query": "Q9UN88"
+          },
+          {
+            "id": "Q9Y5Y9",
+            "gene": "SCN10A",
+            "name": "Sodium channel protein type 10 subunit alpha",
+            "label": "SCN10A · Sodium channel protein type 10 subunit alpha",
+            "query": "Q9Y5Y9"
+          },
+          {
+            "id": "Q9UI33",
+            "gene": "SCN11A",
+            "name": "Sodium channel protein type 11 subunit alpha",
+            "label": "SCN11A · Sodium channel protein type 11 subunit alpha",
+            "query": "Q9UI33"
+          },
+          {
+            "id": "P35498",
+            "gene": "SCN1A",
+            "name": "Sodium channel protein type 1 subunit alpha",
+            "label": "SCN1A · Sodium channel protein type 1 subunit alpha",
+            "query": "P35498"
+          },
+          {
+            "id": "Q99250",
+            "gene": "SCN2A",
+            "name": "Sodium channel protein type 2 subunit alpha",
+            "label": "SCN2A · Sodium channel protein type 2 subunit alpha",
+            "query": "Q99250"
+          },
+          {
+            "id": "Q9NY46",
+            "gene": "SCN3A",
+            "name": "Sodium channel protein type 3 subunit alpha",
+            "label": "SCN3A · Sodium channel protein type 3 subunit alpha",
+            "query": "Q9NY46"
+          },
+          {
+            "id": "P35499",
+            "gene": "SCN4A",
+            "name": "Sodium channel protein type 4 subunit alpha",
+            "label": "SCN4A · Sodium channel protein type 4 subunit alpha",
+            "query": "P35499"
+          },
+          {
+            "id": "Q14524",
+            "gene": "SCN5A",
+            "name": "Sodium channel protein type 5 subunit alpha",
+            "label": "SCN5A · Sodium channel protein type 5 subunit alpha",
+            "query": "Q14524"
+          },
+          {
+            "id": "Q01118",
+            "gene": "SCN7A",
+            "name": "Sodium channel protein type 7 subunit alpha",
+            "label": "SCN7A · Sodium channel protein type 7 subunit alpha",
+            "query": "Q01118"
+          },
+          {
+            "id": "Q9UQD0",
+            "gene": "SCN8A",
+            "name": "Sodium channel protein type 8 subunit alpha",
+            "label": "SCN8A · Sodium channel protein type 8 subunit alpha",
+            "query": "Q9UQD0"
+          },
+          {
+            "id": "Q15858",
+            "gene": "SCN9A",
+            "name": "Sodium channel protein type 9 subunit alpha",
+            "label": "SCN9A · Sodium channel protein type 9 subunit alpha",
+            "query": "Q15858"
+          }
+        ]
+      },
+      {
+        "name": "Nuclear Receptors",
+        "items": [
+          {
+            "id": "P10275",
+            "gene": "AR",
+            "name": "Androgen receptor",
+            "label": "AR · Androgen receptor",
+            "query": "P10275"
+          },
+          {
+            "id": "P03372",
+            "gene": "ESR1",
+            "name": "Estrogen receptor",
+            "label": "ESR1 · Estrogen receptor",
+            "query": "P03372"
+          },
+          {
+            "id": "P04150",
+            "gene": "NR3C1",
+            "name": "Glucocorticoid receptor",
+            "label": "NR3C1 · Glucocorticoid receptor",
+            "query": "P04150"
+          },
+          {
+            "id": "P06401",
+            "gene": "PGR",
+            "name": "Progesterone receptor",
+            "label": "PGR · Progesterone receptor",
+            "query": "P06401"
+          }
+        ]
+      },
+      {
+        "name": "Enzymes & Transporters",
+        "items": [
+          {
+            "id": "P23219",
+            "gene": "PTGS1",
+            "name": "Prostaglandin G/H synthase 1",
+            "label": "PTGS1 · Prostaglandin G/H synthase 1",
+            "query": "P23219"
+          },
+          {
+            "id": "P35354",
+            "gene": "PTGS2",
+            "name": "Prostaglandin G/H synthase 2",
+            "label": "PTGS2 · Prostaglandin G/H synthase 2",
+            "query": "P35354"
+          },
+          {
+            "id": "P23975",
+            "gene": "SLC6A2",
+            "name": "Sodium-dependent noradrenaline transporter",
+            "label": "SLC6A2 · Sodium-dependent noradrenaline transporter",
+            "query": "P23975"
+          },
+          {
+            "id": "P31645",
+            "gene": "SLC6A4",
+            "name": "Sodium-dependent serotonin transporter",
+            "label": "SLC6A4 · Sodium-dependent serotonin transporter",
+            "query": "P31645"
+          }
+        ]
+      },
+      {
+        "name": "Bacterial Targets",
+        "items": [
+          {
+            "id": "P0AEB2",
+            "gene": "dacA",
+            "name": "D-alanyl-D-alanine carboxypeptidase DacA",
+            "label": "dacA · D-alanyl-D-alanine carboxypeptidase DacA",
+            "query": "P0AEB2"
+          },
+          {
+            "id": "P24228",
+            "gene": "dacB",
+            "name": "D-alanyl-D-alanine carboxypeptidase DacB",
+            "label": "dacB · D-alanyl-D-alanine carboxypeptidase DacB",
+            "query": "P24228"
+          },
+          {
+            "id": "P08506",
+            "gene": "dacC",
+            "name": "D-alanyl-D-alanine carboxypeptidase DacC",
+            "label": "dacC · D-alanyl-D-alanine carboxypeptidase DacC",
+            "query": "P08506"
+          },
+          {
+            "id": "P0AD68",
+            "gene": "ftsI",
+            "name": "Peptidoglycan D,D-transpeptidase FtsI",
+            "label": "ftsI · Peptidoglycan D,D-transpeptidase FtsI",
+            "query": "P0AD68"
+          },
+          {
+            "id": "P02918",
+            "gene": "mrcA",
+            "name": "Penicillin-binding protein 1A",
+            "label": "mrcA · Penicillin-binding protein 1A",
+            "query": "P02918"
+          },
+          {
+            "id": "P02919",
+            "gene": "mrcB",
+            "name": "Penicillin-binding protein 1B",
+            "label": "mrcB · Penicillin-binding protein 1B",
+            "query": "P02919"
+          },
+          {
+            "id": "P0AD65",
+            "gene": "mrdA",
+            "name": "Peptidoglycan D,D-transpeptidase MrdA",
+            "label": "mrdA · Peptidoglycan D,D-transpeptidase MrdA",
+            "query": "P0AD65"
+          },
+          {
+            "id": "P0A7L0",
+            "gene": "rplA",
+            "name": "Large ribosomal subunit protein uL1",
+            "label": "rplA · Large ribosomal subunit protein uL1",
+            "query": "P0A7L0"
+          },
+          {
+            "id": "P60422",
+            "gene": "rplB",
+            "name": "Large ribosomal subunit protein uL2",
+            "label": "rplB · Large ribosomal subunit protein uL2",
+            "query": "P60422"
+          },
+          {
+            "id": "P60438",
+            "gene": "rplC",
+            "name": "Large ribosomal subunit protein uL3",
+            "label": "rplC · Large ribosomal subunit protein uL3",
+            "query": "P60438"
+          },
+          {
+            "id": "P60723",
+            "gene": "rplD",
+            "name": "Large ribosomal subunit protein uL4",
+            "label": "rplD · Large ribosomal subunit protein uL4",
+            "query": "P60723"
+          },
+          {
+            "id": "P62399",
+            "gene": "rplE",
+            "name": "Large ribosomal subunit protein uL5",
+            "label": "rplE · Large ribosomal subunit protein uL5",
+            "query": "P62399"
+          },
+          {
+            "id": "P0AG55",
+            "gene": "rplF",
+            "name": "Large ribosomal subunit protein uL6",
+            "label": "rplF · Large ribosomal subunit protein uL6",
+            "query": "P0AG55"
+          },
+          {
+            "id": "P0A7J3",
+            "gene": "rplJ",
+            "name": "Large ribosomal subunit protein uL10",
+            "label": "rplJ · Large ribosomal subunit protein uL10",
+            "query": "P0A7J3"
+          },
+          {
+            "id": "P0A7J7",
+            "gene": "rplK",
+            "name": "Large ribosomal subunit protein uL11",
+            "label": "rplK · Large ribosomal subunit protein uL11",
+            "query": "P0A7J7"
+          },
+          {
+            "id": "P0A7K2",
+            "gene": "rplL",
+            "name": "Large ribosomal subunit protein bL12",
+            "label": "rplL · Large ribosomal subunit protein bL12",
+            "query": "P0A7K2"
+          },
+          {
+            "id": "P0AA10",
+            "gene": "rplM",
+            "name": "Large ribosomal subunit protein uL13",
+            "label": "rplM · Large ribosomal subunit protein uL13",
+            "query": "P0AA10"
+          },
+          {
+            "id": "P0ADY3",
+            "gene": "rplN",
+            "name": "Large ribosomal subunit protein uL14",
+            "label": "rplN · Large ribosomal subunit protein uL14",
+            "query": "P0ADY3"
+          },
+          {
+            "id": "P02413",
+            "gene": "rplO",
+            "name": "Large ribosomal subunit protein uL15",
+            "label": "rplO · Large ribosomal subunit protein uL15",
+            "query": "P02413"
+          },
+          {
+            "id": "P0ADY7",
+            "gene": "rplP",
+            "name": "Large ribosomal subunit protein uL16",
+            "label": "rplP · Large ribosomal subunit protein uL16",
+            "query": "P0ADY7"
+          },
+          {
+            "id": "P0AG44",
+            "gene": "rplQ",
+            "name": "Large ribosomal subunit protein bL17",
+            "label": "rplQ · Large ribosomal subunit protein bL17",
+            "query": "P0AG44"
+          },
+          {
+            "id": "P0C018",
+            "gene": "rplR",
+            "name": "Large ribosomal subunit protein uL18",
+            "label": "rplR · Large ribosomal subunit protein uL18",
+            "query": "P0C018"
+          },
+          {
+            "id": "P0A7K6",
+            "gene": "rplS",
+            "name": "Large ribosomal subunit protein bL19",
+            "label": "rplS · Large ribosomal subunit protein bL19",
+            "query": "P0A7K6"
+          },
+          {
+            "id": "P0A7L3",
+            "gene": "rplT",
+            "name": "Large ribosomal subunit protein bL20",
+            "label": "rplT · Large ribosomal subunit protein bL20",
+            "query": "P0A7L3"
+          },
+          {
+            "id": "P0AG48",
+            "gene": "rplU",
+            "name": "Large ribosomal subunit protein bL21",
+            "label": "rplU · Large ribosomal subunit protein bL21",
+            "query": "P0AG48"
+          },
+          {
+            "id": "P61175",
+            "gene": "rplV",
+            "name": "Large ribosomal subunit protein uL22",
+            "label": "rplV · Large ribosomal subunit protein uL22",
+            "query": "P61175"
+          },
+          {
+            "id": "P0ADZ0",
+            "gene": "rplW",
+            "name": "Large ribosomal subunit protein uL23",
+            "label": "rplW · Large ribosomal subunit protein uL23",
+            "query": "P0ADZ0"
+          },
+          {
+            "id": "P60624",
+            "gene": "rplX",
+            "name": "Large ribosomal subunit protein uL24",
+            "label": "rplX · Large ribosomal subunit protein uL24",
+            "query": "P60624"
+          },
+          {
+            "id": "P68919",
+            "gene": "rplY",
+            "name": "Large ribosomal subunit protein bL25",
+            "label": "rplY · Large ribosomal subunit protein bL25",
+            "query": "P68919"
+          },
+          {
+            "id": "P0A7L8",
+            "gene": "rpmA",
+            "name": "Large ribosomal subunit protein bL27",
+            "label": "rpmA · Large ribosomal subunit protein bL27",
+            "query": "P0A7L8"
+          },
+          {
+            "id": "P0A7M2",
+            "gene": "rpmB",
+            "name": "Large ribosomal subunit protein bL28",
+            "label": "rpmB · Large ribosomal subunit protein bL28",
+            "query": "P0A7M2"
+          },
+          {
+            "id": "P0A7M6",
+            "gene": "rpmC",
+            "name": "Large ribosomal subunit protein uL29",
+            "label": "rpmC · Large ribosomal subunit protein uL29",
+            "query": "P0A7M6"
+          },
+          {
+            "id": "P0AG51",
+            "gene": "rpmD",
+            "name": "Large ribosomal subunit protein uL30",
+            "label": "rpmD · Large ribosomal subunit protein uL30",
+            "query": "P0AG51"
+          },
+          {
+            "id": "P0A7M9",
+            "gene": "rpmE",
+            "name": "Large ribosomal subunit protein bL31",
+            "label": "rpmE · Large ribosomal subunit protein bL31",
+            "query": "P0A7M9"
+          },
+          {
+            "id": "P0A7N4",
+            "gene": "rpmF",
+            "name": "Large ribosomal subunit protein bL32",
+            "label": "rpmF · Large ribosomal subunit protein bL32",
+            "query": "P0A7N4"
+          },
+          {
+            "id": "P0A7N9",
+            "gene": "rpmG",
+            "name": "Large ribosomal subunit protein bL33",
+            "label": "rpmG · Large ribosomal subunit protein bL33",
+            "query": "P0A7N9"
+          },
+          {
+            "id": "P0A7P5",
+            "gene": "rpmH",
+            "name": "Large ribosomal subunit protein bL34",
+            "label": "rpmH · Large ribosomal subunit protein bL34",
+            "query": "P0A7P5"
+          },
+          {
+            "id": "P0A7Q1",
+            "gene": "rpmI",
+            "name": "Large ribosomal subunit protein bL35",
+            "label": "rpmI · Large ribosomal subunit protein bL35",
+            "query": "P0A7Q1"
+          },
+          {
+            "id": "P0A7Q6",
+            "gene": "rpmJ1",
+            "name": "Large ribosomal subunit protein bL36A",
+            "label": "rpmJ1 · Large ribosomal subunit protein bL36A",
+            "query": "P0A7Q6"
+          },
+          {
+            "id": "Q2EEQ2",
+            "gene": "rpmJ2",
+            "name": "Large ribosomal subunit protein bL36B",
+            "label": "rpmJ2 · Large ribosomal subunit protein bL36B",
+            "query": "Q2EEQ2"
+          },
+          {
+            "id": "P0AG67",
+            "gene": "rpsA",
+            "name": "Small ribosomal subunit protein bS1",
+            "label": "rpsA · Small ribosomal subunit protein bS1",
+            "query": "P0AG67"
+          },
+          {
+            "id": "P0A7V0",
+            "gene": "rpsB",
+            "name": "Small ribosomal subunit protein uS2",
+            "label": "rpsB · Small ribosomal subunit protein uS2",
+            "query": "P0A7V0"
+          },
+          {
+            "id": "P0A7V3",
+            "gene": "rpsC",
+            "name": "Small ribosomal subunit protein uS3",
+            "label": "rpsC · Small ribosomal subunit protein uS3",
+            "query": "P0A7V3"
+          },
+          {
+            "id": "P0A7V8",
+            "gene": "rpsD",
+            "name": "Small ribosomal subunit protein uS4",
+            "label": "rpsD · Small ribosomal subunit protein uS4",
+            "query": "P0A7V8"
+          },
+          {
+            "id": "P0A7W1",
+            "gene": "rpsE",
+            "name": "Small ribosomal subunit protein uS5",
+            "label": "rpsE · Small ribosomal subunit protein uS5",
+            "query": "P0A7W1"
+          },
+          {
+            "id": "P02358",
+            "gene": "rpsF",
+            "name": "Small ribosomal subunit protein bS6",
+            "label": "rpsF · Small ribosomal subunit protein bS6",
+            "query": "P02358"
+          },
+          {
+            "id": "P02359",
+            "gene": "rpsG",
+            "name": "Small ribosomal subunit protein uS7",
+            "label": "rpsG · Small ribosomal subunit protein uS7",
+            "query": "P02359"
+          },
+          {
+            "id": "P0A7W7",
+            "gene": "rpsH",
+            "name": "Small ribosomal subunit protein uS8",
+            "label": "rpsH · Small ribosomal subunit protein uS8",
+            "query": "P0A7W7"
+          },
+          {
+            "id": "P0A7X3",
+            "gene": "rpsI",
+            "name": "Small ribosomal subunit protein uS9",
+            "label": "rpsI · Small ribosomal subunit protein uS9",
+            "query": "P0A7X3"
+          },
+          {
+            "id": "P0A7R5",
+            "gene": "rpsJ",
+            "name": "Small ribosomal subunit protein uS10",
+            "label": "rpsJ · Small ribosomal subunit protein uS10",
+            "query": "P0A7R5"
+          },
+          {
+            "id": "P0A7R9",
+            "gene": "rpsK",
+            "name": "Small ribosomal subunit protein uS11",
+            "label": "rpsK · Small ribosomal subunit protein uS11",
+            "query": "P0A7R9"
+          },
+          {
+            "id": "P0A7S3",
+            "gene": "rpsL",
+            "name": "Small ribosomal subunit protein uS12",
+            "label": "rpsL · Small ribosomal subunit protein uS12",
+            "query": "P0A7S3"
+          },
+          {
+            "id": "P0A7S9",
+            "gene": "rpsM",
+            "name": "Small ribosomal subunit protein uS13",
+            "label": "rpsM · Small ribosomal subunit protein uS13",
+            "query": "P0A7S9"
+          },
+          {
+            "id": "P0AG59",
+            "gene": "rpsN",
+            "name": "Small ribosomal subunit protein uS14",
+            "label": "rpsN · Small ribosomal subunit protein uS14",
+            "query": "P0AG59"
+          },
+          {
+            "id": "P0ADZ4",
+            "gene": "rpsO",
+            "name": "Small ribosomal subunit protein uS15",
+            "label": "rpsO · Small ribosomal subunit protein uS15",
+            "query": "P0ADZ4"
+          },
+          {
+            "id": "P0A7T3",
+            "gene": "rpsP",
+            "name": "Small ribosomal subunit protein bS16",
+            "label": "rpsP · Small ribosomal subunit protein bS16",
+            "query": "P0A7T3"
+          },
+          {
+            "id": "P0AG63",
+            "gene": "rpsQ",
+            "name": "Small ribosomal subunit protein uS17",
+            "label": "rpsQ · Small ribosomal subunit protein uS17",
+            "query": "P0AG63"
+          },
+          {
+            "id": "P0A7T7",
+            "gene": "rpsR",
+            "name": "Small ribosomal subunit protein bS18",
+            "label": "rpsR · Small ribosomal subunit protein bS18",
+            "query": "P0A7T7"
+          },
+          {
+            "id": "P0A7U3",
+            "gene": "rpsS",
+            "name": "Small ribosomal subunit protein uS19",
+            "label": "rpsS · Small ribosomal subunit protein uS19",
+            "query": "P0A7U3"
+          },
+          {
+            "id": "P0A7U7",
+            "gene": "rpsT",
+            "name": "Small ribosomal subunit protein bS20",
+            "label": "rpsT · Small ribosomal subunit protein bS20",
+            "query": "P0A7U7"
+          },
+          {
+            "id": "P68679",
+            "gene": "rpsU",
+            "name": "Small ribosomal subunit protein bS21",
+            "label": "rpsU · Small ribosomal subunit protein bS21",
+            "query": "P68679"
+          },
+          {
+            "id": "P0A7N1",
+            "gene": "ykgM",
+            "name": "Large ribosomal subunit protein bL31B",
+            "label": "ykgM · Large ribosomal subunit protein bL31B",
+            "query": "P0A7N1"
+          }
+        ]
+      }
+    ]
+  }
+}

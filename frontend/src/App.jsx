@@ -1,14 +1,17 @@
-import { useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import { useUrlState } from './hooks/useUrlState';
 import { useSearch } from './hooks/useSearch';
 import { SearchBar } from './components/SearchBar';
 import { ResultList } from './components/ResultList';
 import { HowToRead } from './components/HowToRead';
+import { ExamplesPanel } from './components/ExamplesPanel';
 
 function App() {
   const [urlState, setUrlState] = useUrlState();
   const { mode, q, topN } = urlState;
   const [showHowToRead, setShowHowToRead] = useState(false);
+  const [showExamples, setShowExamples] = useState(false);
+  const examplesTriggerRef = useRef(null);
 
   const {
     data,
@@ -28,6 +31,20 @@ function App() {
   const handleSearch = (newQuery) => {
     setUrlState({ q: newQuery });
   };
+
+  const handleCloseExamples = useCallback(() => {
+    setShowExamples(false);
+    requestAnimationFrame(() => {
+      examplesTriggerRef.current?.focus();
+    });
+  }, []);
+
+  const handleSelectExample = useCallback((selectedQuery) => {
+    setUrlState({ q: selectedQuery });
+    if (typeof window !== 'undefined' && window.innerWidth < 640) {
+      setShowExamples(false);
+    }
+  }, [setUrlState]);
 
   return (
     <div className="app-container">
@@ -84,6 +101,9 @@ function App() {
           recentSearches={recentSearches}
           onClearRecent={clearRecent}
           loading={loading}
+          onOpenExamples={() => setShowExamples(true)}
+          examplesOpen={showExamples}
+          examplesTriggerRef={examplesTriggerRef}
         />
 
         <ResultList
@@ -101,6 +121,14 @@ function App() {
       <HowToRead
         isOpen={showHowToRead}
         onClose={() => setShowHowToRead(false)}
+      />
+
+      {/* More Examples Side Panel / Mobile Bottom Sheet */}
+      <ExamplesPanel
+        isOpen={showExamples}
+        mode={mode}
+        onClose={handleCloseExamples}
+        onSelectExample={handleSelectExample}
       />
 
       {/* Persistent Research Tool Footer */}
