@@ -1,0 +1,16 @@
+protocol,note,model,raw_weights,normalized_sum1
+P1_dn,,PairwiseLogReg_Raw3,"{""S"": 6.7782, ""T"": 4.1821, ""E"": 6.3466}","{""S"": 0.3916, ""T"": 0.2416, ""E"": 0.3667}"
+P1_dn,,PairwiseLogReg_HubFree8,"{""S"": 0.4511, ""T"": 0.8559, ""E"": 0.6211, ""S_x_T"": -0.3984, ""both_have_target"": 0.2219, ""both_have_se"": -0.1277, ""n_shared_targets"": -0.0453, ""n_shared_se"": -0.1124}",
+P1_dn,,BalancedPointwise_HubFree8,"{""S"": 0.4724, ""T"": 0.8741, ""E"": 0.5969, ""S_x_T"": -0.3884, ""both_have_target"": 0.0455, ""both_have_se"": -0.2373, ""n_shared_targets"": -0.0555, ""n_shared_se"": -0.0852}",
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,PairwiseLogReg_Raw3,"{""S"": 5.7992, ""T"": 3.8048, ""E"": 6.2074}","{""S"": 0.3668, ""T"": 0.2406, ""E"": 0.3926}"
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,PairwiseLogReg_HubFree8,"{""S"": 0.3353, ""T"": 1.1437, ""E"": 0.599, ""S_x_T"": -0.677, ""both_have_target"": 0.2161, ""both_have_se"": -0.1185, ""n_shared_targets"": -0.0826, ""n_shared_se"": -0.1141}",
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,BalancedPointwise_HubFree8,"{""S"": 0.3293, ""T"": 1.0539, ""E"": 0.5709, ""S_x_T"": -0.5463, ""both_have_target"": 0.0436, ""both_have_se"": -0.2249, ""n_shared_targets"": -0.0788, ""n_shared_se"": -0.0784}",
+P3_dn,,PairwiseLogReg_Raw3,"{""S"": 3.102, ""T"": 1.7157, ""E"": 5.272}","{""S"": 0.3074, ""T"": 0.17, ""E"": 0.5225}"
+P3_dn,,PairwiseLogReg_HubFree8,"{""S"": 0.1853, ""T"": 0.3196, ""E"": 0.5564, ""S_x_T"": -0.2165, ""both_have_target"": 0.1963, ""both_have_se"": -0.1252, ""n_shared_targets"": 0.0236, ""n_shared_se"": -0.1267}",
+P3_dn,,BalancedPointwise_HubFree8,"{""S"": 0.1896, ""T"": 0.2807, ""E"": 0.2886, ""S_x_T"": -0.1243, ""both_have_target"": 0.0678, ""both_have_se"": -0.0765, ""n_shared_targets"": 0.0227, ""n_shared_se"": 0.0307}",
+P4,,PairwiseLogReg_Raw3,"{""S"": 0.5796, ""T"": 1.6053, ""E"": 3.7342}","{""S"": 0.0979, ""T"": 0.2712, ""E"": 0.6309}"
+P4,,PairwiseLogReg_HubFree8,"{""S"": 0.0485, ""T"": 0.2439, ""E"": 0.1459, ""S_x_T"": -0.0929, ""both_have_target"": 0.1742, ""both_have_se"": 0.1141, ""n_shared_targets"": -0.0557, ""n_shared_se"": -0.0049}",
+P4,,BalancedPointwise_HubFree8,"{""S"": 0.1246, ""T"": 0.2174, ""E"": 0.0242, ""S_x_T"": -0.0862, ""both_have_target"": 0.0978, ""both_have_se"": 0.1045, ""n_shared_targets"": -0.0272, ""n_shared_se"": 0.0431}",
+P4b,,PairwiseLogReg_Raw3,"{""S"": 1.3171, ""T"": 3.3336, ""E"": 4.1882}","{""S"": 0.149, ""T"": 0.3772, ""E"": 0.4738}"
+P4b,,PairwiseLogReg_HubFree8,"{""S"": 0.0646, ""T"": 0.2915, ""E"": 0.1881, ""S_x_T"": -0.0289, ""both_have_target"": 0.1682, ""both_have_se"": 0.0892, ""n_shared_targets"": -0.0083, ""n_shared_se"": -0.0062}",
+P4b,,BalancedPointwise_HubFree8,"{""S"": 0.1396, ""T"": 0.2389, ""E"": 0.0806, ""S_x_T"": 0.0451, ""both_have_target"": 0.0902, ""both_have_se"": 0.0564, ""n_shared_targets"": 0.0201, ""n_shared_se"": 0.0522}",

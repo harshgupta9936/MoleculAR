@@ -1,0 +1,37 @@
+{
+  "expected_db_sha256": "D88A2333743AF2DBE859B3717764B6A645B9786CAA6F059CC9558E29C7FF0DA7",
+  "seeds": [42, 43, 44],
+  "primary_seed": 42,
+  "shuffle_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19],
+  "n_folds": 5,
+  "pairwise_neg_per_pos": 5,
+  "pairwise_max_pos_per_query": 50,
+  "balanced_neg_per_pos": 5,
+  "balanced_max_pos_per_query": 50,
+  "bootstrap_resamples": 1000,
+  "bootstrap_seed": 42,
+  "protocols": ["P1_dn", "P2a_dn_0.4", "P3_dn", "P4", "P4b"],
+  "raw3_features": ["S", "T", "E"],
+  "hub_free_features": [
+    "S",
+    "T",
+    "E",
+    "S_x_T",
+    "both_have_target",
+    "both_have_se",
+    "n_shared_targets",
+    "n_shared_se"
+  ],
+  "logreg_pairwise": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "fit_intercept": false
+  },
+  "logreg_balanced": {
+    "C": 1.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "fit_intercept": true
+  }
+}

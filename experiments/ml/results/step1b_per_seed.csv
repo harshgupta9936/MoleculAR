@@ -1,0 +1,67 @@
+protocol,note,model,variant,seed,n_queries,hit10,mrr,diff_m7_hit10,diff_m7_mrr,diff_m8_hit10,diff_m8_mrr,success_rule
+P1_dn,,LogReg,hub_free_headline,42,1659,0.767932,0.613035,0.013864,0.02601,0.499699,0.45901,PASS
+P1_dn,,XGBRanker,hub_free_headline,42,1659,0.696805,0.422569,-0.057263,-0.164456,0.428571,0.268544,FAIL
+P1_dn,,LogReg,hub_included (candidate-ID risk),42,1659,0.766727,0.612444,0.012658,0.02542,0.498493,0.458419,PASS
+P1_dn,,XGBRanker,hub_included (candidate-ID risk),42,1659,0.699216,0.476811,-0.054852,-0.110214,0.430983,0.322785,FAIL
+P1_dn,,LogReg,hub_free_headline,43,1659,0.774563,0.619889,0.020494,0.032865,0.506329,0.465864,PASS
+P1_dn,,XGBRanker,hub_free_headline,43,1659,0.758288,0.50569,0.004219,-0.081334,0.490054,0.351665,FAIL
+P1_dn,,LogReg,hub_included (candidate-ID risk),43,1659,0.772755,0.620031,0.018686,0.033006,0.504521,0.466006,PASS
+P1_dn,,XGBRanker,hub_included (candidate-ID risk),43,1659,0.764316,0.545738,0.010247,-0.041287,0.496082,0.391712,FAIL
+P1_dn,,LogReg,hub_free_headline,44,1659,0.76733,0.607351,0.013261,0.020327,0.499096,0.453326,PASS
+P1_dn,,XGBRanker,hub_free_headline,44,1659,0.75226,0.474423,-0.001808,-0.112602,0.484027,0.320398,FAIL
+P1_dn,,LogReg,hub_included (candidate-ID risk),44,1659,0.767932,0.608277,0.013864,0.021252,0.499699,0.454251,PASS
+P1_dn,,XGBRanker,hub_included (candidate-ID risk),44,1659,0.757083,0.51799,0.003014,-0.069035,0.488849,0.363965,FAIL
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,LogReg,hub_free_headline,42,1645,0.689362,0.472848,0.035866,0.098243,0.418845,0.31884,PASS
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,XGBRanker,hub_free_headline,42,1645,0.66383,0.393844,0.010334,0.019239,0.393313,0.239836,FAIL
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,LogReg,hub_included (candidate-ID risk),42,1645,0.68693,0.474381,0.033435,0.099776,0.416413,0.320373,PASS
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,XGBRanker,hub_included (candidate-ID risk),42,1645,0.683891,0.457644,0.030395,0.083039,0.413374,0.303636,PASS
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,LogReg,hub_free_headline,43,1645,0.691185,0.473252,0.03769,0.098646,0.420669,0.319244,PASS
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,XGBRanker,hub_free_headline,43,1645,0.655927,0.398682,0.002432,0.024077,0.38541,0.244674,FAIL
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,LogReg,hub_included (candidate-ID risk),43,1645,0.690578,0.474747,0.037082,0.100142,0.420061,0.320739,PASS
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,XGBRanker,hub_included (candidate-ID risk),43,1645,0.634043,0.364288,-0.019453,-0.010318,0.363526,0.21028,FAIL
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,LogReg,hub_free_headline,44,1645,0.688754,0.471711,0.035258,0.097105,0.418237,0.317703,PASS
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,XGBRanker,hub_free_headline,44,1645,0.603647,0.333404,-0.049848,-0.041201,0.333131,0.179396,FAIL
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,LogReg,hub_included (candidate-ID risk),44,1645,0.68997,0.473427,0.036474,0.098822,0.419453,0.319419,PASS
+P2a_dn_0.4,threshold-defined; not counted toward conclusions,XGBRanker,hub_included (candidate-ID risk),44,1645,0.658359,0.400275,0.004863,0.02567,0.387842,0.246268,FAIL
+P3_dn,,LogReg,hub_free_headline,42,1240,0.31371,0.13687,0.066129,0.014606,0.020161,-0.017861,FAIL
+P3_dn,,XGBRanker,hub_free_headline,42,1240,0.242742,0.09111,-0.004839,-0.031154,-0.050806,-0.063621,FAIL
+P3_dn,,LogReg,hub_included (candidate-ID risk),42,1240,0.307258,0.139696,0.059677,0.017433,0.01371,-0.015034,FAIL
+P3_dn,,XGBRanker,hub_included (candidate-ID risk),42,1240,0.284677,0.113802,0.037097,-0.008461,-0.008871,-0.040928,FAIL
+P3_dn,,LogReg,hub_free_headline,43,1240,0.318548,0.137479,0.070968,0.015215,0.025,-0.017251,FAIL
+P3_dn,,XGBRanker,hub_free_headline,43,1240,0.252419,0.091115,0.004839,-0.031149,-0.041129,-0.063616,FAIL
+P3_dn,,LogReg,hub_included (candidate-ID risk),43,1240,0.308871,0.137978,0.06129,0.015715,0.015323,-0.016752,FAIL
+P3_dn,,XGBRanker,hub_included (candidate-ID risk),43,1240,0.258871,0.10326,0.01129,-0.019003,-0.034677,-0.05147,FAIL
+P3_dn,,LogReg,hub_free_headline,44,1240,0.312097,0.138772,0.064516,0.016509,0.018548,-0.015958,FAIL
+P3_dn,,XGBRanker,hub_free_headline,44,1240,0.26129,0.100353,0.01371,-0.02191,-0.032258,-0.054377,FAIL
+P3_dn,,LogReg,hub_included (candidate-ID risk),44,1240,0.306452,0.138444,0.058871,0.01618,0.012903,-0.016287,FAIL
+P3_dn,,XGBRanker,hub_included (candidate-ID risk),44,1240,0.274194,0.12024,0.026613,-0.002024,-0.019355,-0.034491,FAIL
+P4,,LogReg,hub_free_headline,42,965,0.131606,0.054963,0.009326,-0.014256,-0.032124,-0.013347,FAIL
+P4,,XGBRanker,hub_free_headline,42,965,0.098446,0.044575,-0.023834,-0.024644,-0.065285,-0.023734,FAIL
+P4,,LogReg,hub_included (candidate-ID risk),42,965,0.119171,0.050637,-0.003109,-0.018582,-0.04456,-0.017672,FAIL
+P4,,XGBRanker,hub_included (candidate-ID risk),42,965,0.26114,0.126008,0.13886,0.056789,0.097409,0.057699,PASS
+P4,,XGBRanker,identity_mem_rand_cand_id,42,965,0.202073,0.095838,0.079793,0.026619,0.038342,0.027529,PASS
+P4,,LogReg,hub_free_headline,43,965,0.132642,0.058428,0.010363,-0.010791,-0.031088,-0.009881,FAIL
+P4,,XGBRanker,hub_free_headline,43,965,0.101554,0.04023,-0.020725,-0.028989,-0.062176,-0.028079,FAIL
+P4,,LogReg,hub_included (candidate-ID risk),43,965,0.131606,0.054894,0.009326,-0.014325,-0.032124,-0.013415,FAIL
+P4,,XGBRanker,hub_included (candidate-ID risk),43,965,0.246632,0.101165,0.124352,0.031946,0.082902,0.032856,PASS
+P4,,XGBRanker,identity_mem_rand_cand_id,43,965,0.21658,0.098509,0.094301,0.02929,0.05285,0.0302,PASS
+P4,,LogReg,hub_free_headline,44,965,0.127461,0.055925,0.005181,-0.013294,-0.036269,-0.012384,FAIL
+P4,,XGBRanker,hub_free_headline,44,965,0.102591,0.04603,-0.019689,-0.023189,-0.06114,-0.022279,FAIL
+P4,,LogReg,hub_included (candidate-ID risk),44,965,0.116062,0.052947,-0.006218,-0.016272,-0.047668,-0.015362,FAIL
+P4,,XGBRanker,hub_included (candidate-ID risk),44,965,0.20829,0.093931,0.08601,0.024712,0.04456,0.025622,PASS
+P4,,XGBRanker,identity_mem_rand_cand_id,44,965,0.203109,0.079558,0.080829,0.010339,0.039378,0.011249,FAIL
+P4b,,LogReg,hub_free_headline,42,965,0.215544,0.142334,0.020725,0.009762,-0.027979,0.041752,FAIL
+P4b,,XGBRanker,hub_free_headline,42,965,0.19171,0.092254,-0.003109,-0.040318,-0.051813,-0.008328,FAIL
+P4b,,LogReg,hub_included (candidate-ID risk),42,965,0.210363,0.135692,0.015544,0.003121,-0.033161,0.03511,FAIL
+P4b,,XGBRanker,hub_included (candidate-ID risk),42,965,0.287047,0.161294,0.092228,0.028722,0.043523,0.060712,PASS
+P4b,,XGBRanker,identity_mem_rand_cand_id,42,965,0.293264,0.173078,0.098446,0.040507,0.049741,0.072496,PASS
+P4b,,LogReg,hub_free_headline,43,965,0.217617,0.145765,0.022798,0.013194,-0.025907,0.045184,FAIL
+P4b,,XGBRanker,hub_free_headline,43,965,0.18342,0.088021,-0.011399,-0.04455,-0.060104,-0.012561,FAIL
+P4b,,LogReg,hub_included (candidate-ID risk),43,965,0.220725,0.141576,0.025907,0.009005,-0.022798,0.040994,FAIL
+P4b,,XGBRanker,hub_included (candidate-ID risk),43,965,0.295337,0.152979,0.100518,0.020408,0.051813,0.052397,PASS
+P4b,,XGBRanker,identity_mem_rand_cand_id,43,965,0.363731,0.185325,0.168912,0.052754,0.120207,0.084743,PASS
+P4b,,LogReg,hub_free_headline,44,965,0.21658,0.144216,0.021762,0.011644,-0.026943,0.043634,FAIL
+P4b,,XGBRanker,hub_free_headline,44,965,0.184456,0.089962,-0.010363,-0.042609,-0.059067,-0.01062,FAIL
+P4b,,LogReg,hub_included (candidate-ID risk),44,965,0.215544,0.137339,0.020725,0.004768,-0.027979,0.036757,FAIL
+P4b,,XGBRanker,hub_included (candidate-ID risk),44,965,0.33057,0.180509,0.135751,0.047937,0.087047,0.079927,PASS
+P4b,,XGBRanker,identity_mem_rand_cand_id,44,965,0.359585,0.189286,0.164767,0.056715,0.116062,0.088704,PASS

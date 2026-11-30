@@ -1,0 +1,13 @@
+{
+  "xgb_shuffle_seed0_best_iterations": [
+    29,
+    10,
+    20,
+    9,
+    5
+  ],
+  "xgb_shuffle_seed0_mean_tie_fraction": 0.9140453055156913,
+  "xgb_shuffle_seed0_hit10": 0.19529837251356238,
+  "xgb_shuffle_20seed_mean_hit10": 0.19132007233273057,
+  "xgb_shuffle_20seed_std_hit10": 0.055449982729618645
+}

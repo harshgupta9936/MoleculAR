@@ -1,0 +1,17 @@
+protocol,control,model,hit10_mean,hit10_ci_low,hit10_ci_high,mrr_mean,rand_hit10,auc_clean,auc_leaky_row
+P1_dn,label_shuffle,LogReg_LabelShuffle,0.346594,0.322468,0.368294,0.2619,0.144918,,
+P1_dn,label_shuffle,XGBRanker_LabelShuffle,0.216395,0.195901,0.237492,0.113951,0.144918,,
+P1_dn,leaky_row_split_demo,LogReg_Headline,,,,,,0.67876,0.679828
+P1_dn,leaky_row_split_demo,XGB_LeakyVsClean,,,,,,0.662046,0.704093
+P2a_dn_0.4,label_shuffle,LogReg_LabelShuffle,0.403647,0.381125,0.426748,0.239242,0.140737,,
+P2a_dn_0.4,label_shuffle,XGBRanker_LabelShuffle,0.139818,0.123404,0.157447,0.049316,0.140737,,
+P2a_dn_0.4,leaky_row_split_demo,LogReg_Headline,,,,,,0.664746,0.666147
+P2a_dn_0.4,leaky_row_split_demo,XGB_LeakyVsClean,,,,,,0.651149,0.694147
+P3_dn,label_shuffle,LogReg_LabelShuffle,0.184677,0.164516,0.208065,0.080733,0.121762,,
+P3_dn,label_shuffle,XGBRanker_LabelShuffle,0.077419,0.062097,0.093569,0.038369,0.121762,,
+P3_dn,leaky_row_split_demo,LogReg_Headline,,,,,,0.617054,0.621896
+P3_dn,leaky_row_split_demo,XGB_LeakyVsClean,,,,,,0.604247,0.661049
+P4,label_shuffle,LogReg_LabelShuffle,0.090155,0.072539,0.108834,0.038595,0.052461,,
+P4,label_shuffle,XGBRanker_LabelShuffle,0.06114,0.046632,0.076684,0.03072,0.052461,,
+P4b,label_shuffle,LogReg_LabelShuffle,0.137824,0.115026,0.160622,0.080308,0.061161,,
+P4b,label_shuffle,XGBRanker_LabelShuffle,0.048705,0.035233,0.062176,0.02648,0.061161,,
